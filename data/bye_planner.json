@@ -2,37 +2,7 @@
  "updated": "2026-11-24",
  "weeks": "12-14",
  "leagues": [
-  {
-   "league": "TRUMP",
-   "team": "BrownEnergy",
-   "platform": "Sleeper",
-   "status": "red",
-   "summary": "W13 RB hole",
-   "items": [
     {
-     "week": 12,
-     "slot": null,
-     "issue": "No teams on bye in W12",
-     "suggestion": "No move needed",
-     "severity": "green"
-    },
-    {
-     "week": 13,
-     "slot": "RB",
-     "issue": "Derrick Henry and Justice Hill (both BAL) are on bye, along with Mark Andrews (BAL) and Adonai Mitchell (NYJ). Jadarian Price is your only RB left",
-     "suggestion": "Stash an RB: Kimani Vidal (LAC, 58.6) or Ty Johnson (BUF, 53.2), both past their byes. Hunter Henry plays TE; optional WR depth Kalif Raymond (CHI, 76.1)",
-     "severity": "red"
-    },
-    {
-     "week": 14,
-     "slot": null,
-     "issue": "No starters on bye (ARI, DAL off)",
-     "suggestion": "No move needed",
-     "severity": "green"
-    }
-   ]
-  },
-  {
    "league": "PCD",
    "team": "Travis Brown*",
    "platform": "Sleeper",

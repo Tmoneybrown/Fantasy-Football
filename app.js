@@ -435,9 +435,18 @@
     { kind: "fa", title: "Free Agent Radar", file: "data/free_agents.json" }
   ];
 
+  function canonLeague(name) {
+    if (name === "Lonestar Dynasty") return "Lonestar";
+    if (name === "Brews and Q's") return "Brews";
+    if (name === "Tomball Never Dies") return "Tomball";
+    return name;
+  }
+
   function byLeague(data) {
     var map = {};
-    (data.leagues || []).forEach(function (league) { map[league.league] = league; });
+    (data.leagues || []).forEach(function (league) {
+      map[canonLeague(league.league)] = league;
+    });
     return map;
   }
 
@@ -493,14 +502,14 @@
       "</section>";
   }
 
-  var TEAM_ORDER = ["TRUMP", "PCD", "TRTOFF", "Lonestar Dynasty", "Brews and Q's", "Tomball Never Dies"];
+  var TEAM_ORDER = ["PCD", "TRTOFF", "Lonestar", "Brews", "Tomball"];
 
   function renderTeams(reports) {
     var maps = {};
     var seen = {};
     reports.forEach(function (report) {
       maps[report.kind] = byLeague(report.data);
-      (report.data.leagues || []).forEach(function (league) { seen[league.league] = true; });
+      (report.data.leagues || []).forEach(function (league) { seen[canonLeague(league.league)] = true; });
     });
     var order = TEAM_ORDER.filter(function (name) { return seen[name]; });
     Object.keys(seen).forEach(function (name) {
