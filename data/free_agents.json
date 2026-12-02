@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "through_week": 12,
  "leagues": [
   {
@@ -9,6 +9,15 @@
    "scoring": "Half PPR",
    "top_by_pos": {
     "QB": [
+     {
+      "player": "Tyler Shough",
+      "team": "NO",
+      "rank": 13,
+      "pts": 192.1,
+      "status": "drop",
+      "note": "dropped Wed 12/02",
+      "tag": "DROP"
+     },
      {
       "player": "Geno Smith",
       "team": "NYJ",
@@ -24,6 +33,15 @@
       "status": "fa"
      },
      {
+      "player": "Aaron Rodgers",
+      "team": "FA",
+      "rank": 21,
+      "pts": 154.7,
+      "status": "drop",
+      "note": "dropped Tue 12/01",
+      "tag": "DROP"
+     },
+     {
       "player": "Justin Herbert",
       "team": "LAC",
       "rank": 23,
@@ -36,23 +54,18 @@
       "rank": 24,
       "pts": 125.3,
       "status": "fa"
-     },
-     {
-      "player": "Sam Darnold",
-      "team": "SEA",
-      "rank": 25,
-      "pts": 118.4,
-      "status": "fa"
-     },
-     {
-      "player": "Malik Willis",
-      "team": "MIA",
-      "rank": 26,
-      "pts": 111.0,
-      "status": "fa"
      }
     ],
     "WR": [
+     {
+      "player": "Devaughn Vele",
+      "team": "NO",
+      "rank": 28,
+      "pts": 95.7,
+      "status": "drop",
+      "note": "dropped Wed 11/25",
+      "tag": "DROP"
+     },
      {
       "player": "Michael Wilson",
       "team": "ARI",
@@ -74,9 +87,7 @@
       "team": "LV",
       "rank": 11,
       "pts": 81.8,
-      "status": "drop",
-      "note": "dropped Wed 11/25",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Darren Waller",
@@ -110,11 +121,35 @@
    },
    "new_drops": [
     {
-     "player": "Michael Mayer",
+     "player": "Tyler Shough",
+     "pos": "QB",
+     "team": "NO",
+     "rank": 13,
+     "pts": 192.1,
+     "note": "dropped Wed 12/02"
+    },
+    {
+     "player": "Aaron Rodgers",
+     "pos": "QB",
+     "team": "FA",
+     "rank": 21,
+     "pts": 154.7,
+     "note": "dropped Tue 12/01"
+    },
+    {
+     "player": "Tyler Higbee",
      "pos": "TE",
-     "team": "LV",
-     "rank": 11,
-     "pts": 81.8,
+     "team": "LAR",
+     "rank": 28,
+     "pts": 55.8,
+     "note": "dropped Wed 12/02"
+    },
+    {
+     "player": "Devaughn Vele",
+     "pos": "WR",
+     "team": "NO",
+     "rank": 28,
+     "pts": 95.7,
      "note": "dropped Wed 11/25"
     }
    ]
@@ -417,7 +452,8 @@
       "team": "NYG",
       "rank": 29,
       "pts": 93.7,
-      "status": "fa"
+      "status": "fa",
+      "injury": "Questionable"
      }
     ],
     "TE": [
@@ -434,7 +470,7 @@
       "rank": 27,
       "pts": 53.9,
       "status": "fa",
-      "injury": "Out"
+      "injury": "Questionable"
      },
      {
       "player": "Mason Taylor",
@@ -481,7 +517,7 @@
       "rank": 21,
       "pts": 176.5,
       "status": "fa",
-      "injury": "Out"
+      "injury": "IR"
      },
      {
       "player": "Michael Penix Jr.",
@@ -505,8 +541,7 @@
       "team": "SEA",
       "rank": 29,
       "pts": 68.8,
-      "status": "fa",
-      "injury": "Out"
+      "status": "fa"
      }
     ],
     "TE": [
@@ -530,7 +565,7 @@
       "rank": 15,
       "pts": 53.7,
       "status": "fa",
-      "injury": "Out"
+      "injury": "Questionable"
      },
      {
       "player": "Hunter Henry",
@@ -545,7 +580,7 @@
       "rank": 20,
       "pts": 46.8,
       "status": "fa",
-      "injury": "Out"
+      "injury": "Questionable"
      },
      {
       "player": "Darnell Washington",
@@ -592,7 +627,7 @@
       "rank": 18,
       "pts": 148.32,
       "status": "fa",
-      "injury": "Out"
+      "injury": "IR"
      },
      {
       "player": "Cam Ward",
@@ -641,7 +676,7 @@
       "rank": 27,
       "pts": 105.3,
       "status": "fa",
-      "injury": "Out"
+      "injury": "Questionable"
      }
     ],
     "TE": [
@@ -679,7 +714,7 @@
       "rank": 17,
       "pts": 85.1,
       "status": "fa",
-      "injury": "Out"
+      "injury": "Questionable"
      },
      {
       "player": "Dalton Schultz",
