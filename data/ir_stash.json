@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01",
- "graphic_date": "2026-12-01",
+ "updated": "2026-12-02",
+ "graphic_date": "2026-12-02",
  "weeks": {
   "W13": "Dec 3-7",
   "W14": "Dec 10-14",
@@ -50,8 +50,9 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 3
+       "ret_wk": 14,
+       "rank": 3,
+       "note": "return moved Dec 3\u2192Dec 13 (W14)"
       },
       {
        "player": "Isaac Guerendo",
@@ -445,8 +446,9 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 4
+       "ret_wk": 14,
+       "rank": 4,
+       "note": "return moved Dec 3\u2192Dec 13 (W14)"
       },
       {
        "player": "Isaac Guerendo",
@@ -846,8 +848,9 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 2
+       "ret_wk": 14,
+       "rank": 2,
+       "note": "return moved Dec 3\u2192Dec 13 (W14)"
       },
       {
        "player": "Isaac Guerendo",
@@ -1090,20 +1093,12 @@
        "rank": 14
       },
       {
-       "player": "Jack Bech",
-       "pos": "WR",
-       "team": "LV",
-       "ret_wk": "Active",
-       "note": "off IR, activated by Nov 3",
-       "rank": 9
-      },
-      {
        "player": "Beaux Collins",
        "pos": "WR",
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 10
+       "rank": 9
       },
       {
        "player": "Ronnie Rivers",
@@ -1119,7 +1114,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 11
+       "rank": 10
       },
       {
        "player": "Carter Runyon",
@@ -1159,7 +1154,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 12
+       "rank": 11
       },
       {
        "player": "Dont'e Thornton",
@@ -1167,7 +1162,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 13
+       "rank": 12
       }
      ]
     }
@@ -1215,8 +1210,9 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 3
+       "ret_wk": 14,
+       "rank": 3,
+       "note": "return moved Dec 3\u2192Dec 13 (W14)"
       },
       {
        "player": "Isaac Guerendo",
@@ -1515,14 +1511,6 @@
        "rank": 7
       },
       {
-       "player": "Dylan Sampson",
-       "pos": "RB",
-       "team": "CLE",
-       "ret_wk": "Active",
-       "note": "off IR, activated by Oct 27",
-       "rank": 17
-      },
-      {
        "player": "Eli Stowers",
        "pos": "TE",
        "team": "PHI",
@@ -1608,8 +1596,9 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 3
+       "ret_wk": 14,
+       "rank": 3,
+       "note": "return moved Dec 3\u2192Dec 13 (W14)"
       },
       {
        "player": "Isaac Guerendo",
