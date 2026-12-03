@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02",
- "graphic_date": "2026-12-02",
+ "updated": "2026-12-03",
+ "graphic_date": "2026-12-03",
  "weeks": {
   "W13": "Dec 3-7",
   "W14": "Dec 10-14",
@@ -36,23 +36,12 @@
        "rank": 1
       },
       {
-       "player": "Jonathon Brooks",
-       "pos": "RB",
-       "team": "CAR",
-       "status": "IR-R",
-       "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 30\u2192Dec 6 (W13)",
-       "rank": 2
-      },
-      {
        "player": "Brashard Smith",
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 3,
-       "note": "return moved Dec 3\u2192Dec 13 (W14)"
+       "rank": 2
       },
       {
        "player": "Isaac Guerendo",
@@ -60,25 +49,27 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 4
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 3
       },
       {
        "player": "Christian Kirk",
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 13,
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 2
       },
       {
        "player": "Tyrone Tracy",
        "pos": "RB",
        "team": "NYG",
+       "status": "IR-R",
        "injury": "Hamstring",
        "ret_wk": 13,
-       "rank": 5
+       "rank": 4
       }
      ]
     },
@@ -111,8 +102,8 @@
        "team": "CLE",
        "status": "IR-NFI",
        "injury": "Personal",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 3
       },
       {
@@ -121,8 +112,8 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 3
       },
       {
@@ -130,9 +121,9 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 6
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 5
       },
       {
        "player": "Trey Lance",
@@ -142,6 +133,14 @@
        "ret_wk": 13,
        "note": "return moved Nov 29\u2192Dec 6 (W13)",
        "rank": 1
+      },
+      {
+       "player": "Tyler Goodson",
+       "pos": "RB",
+       "team": "DAL",
+       "injury": "Knee - ACL + MCL",
+       "ret_wk": 15,
+       "rank": 6
       },
       {
        "player": "Alec Ingold",
@@ -209,29 +208,23 @@
        "rank": 5
       },
       {
-       "player": "De'Zhaun Stribling",
-       "pos": "WR",
-       "team": "SF",
-       "injury": "Ankle",
-       "ret_wk": 14,
-       "rank": 6
-      },
-      {
        "player": "Dyami Brown",
        "pos": "WR",
        "team": "WAS",
+       "status": "IR-R",
        "injury": "Calf",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 7
+       "ret_wk": 13,
+       "note": "return moved Dec 13\u2192Dec 6 (W13, designated to return)",
+       "rank": 6
       },
       {
        "player": "Joshua Palmer",
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 8
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 7
       },
       {
        "player": "Demond Claiborne",
@@ -279,12 +272,20 @@
      "category": "Off IR Now (still available)",
      "players": [
       {
+       "player": "Jonathon Brooks",
+       "pos": "RB",
+       "team": "CAR",
+       "ret_wk": "Active",
+       "note": "off IR, activated by Dec 3",
+       "rank": 14
+      },
+      {
        "player": "Andrei Iosivas",
        "pos": "WR",
        "team": "CIN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Raheim Sanders",
@@ -292,7 +293,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 14
+       "rank": 15
       },
       {
        "player": "Tyler Badie",
@@ -300,7 +301,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 27",
-       "rank": 15
+       "rank": 16
       },
       {
        "player": "Mack Hollins",
@@ -308,7 +309,7 @@
        "team": "NE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 10
+       "rank": 9
       },
       {
        "player": "Pat Bryant",
@@ -316,7 +317,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 11
+       "rank": 10
       },
       {
        "player": "Beaux Collins",
@@ -324,7 +325,7 @@
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 12
+       "rank": 11
       },
       {
        "player": "Ronnie Rivers",
@@ -332,7 +333,7 @@
        "team": "LAR",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 16
+       "rank": 17
       },
       {
        "player": "Demarcus Robinson",
@@ -340,7 +341,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 13
+       "rank": 12
       },
       {
        "player": "Carter Runyon",
@@ -380,7 +381,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 14
+       "rank": 13
       },
       {
        "player": "Dont'e Thornton",
@@ -388,7 +389,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 15
+       "rank": 14
       }
      ]
     }
@@ -426,20 +427,11 @@
        "player": "Tank Bigsby",
        "pos": "RB",
        "team": "PHI",
+       "status": "IR-R",
        "injury": "Abdomen",
        "ret_wk": 13,
        "note": "return moved to Nov 22 (W11)",
        "rank": 2
-      },
-      {
-       "player": "Jonathon Brooks",
-       "pos": "RB",
-       "team": "CAR",
-       "status": "IR-R",
-       "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 30\u2192Dec 6 (W13)",
-       "rank": 3
       },
       {
        "player": "Brashard Smith",
@@ -447,8 +439,7 @@
        "team": "KC",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 4,
-       "note": "return moved Dec 3\u2192Dec 13 (W14)"
+       "rank": 3
       },
       {
        "player": "Isaac Guerendo",
@@ -456,9 +447,18 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 5
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 4
+      },
+      {
+       "player": "Davante Adams",
+       "pos": "WR",
+       "team": "LAR",
+       "injury": "Hamstring",
+       "ret_wk": 14,
+       "note": "newly available in MFL (dropped)",
+       "rank": 2
       },
       {
        "player": "Romeo Doubs",
@@ -468,23 +468,44 @@
        "injury": "Shoulder",
        "ret_wk": 13,
        "note": "return moved Nov 29\u2192Dec 6 (W13)",
-       "rank": 2
+       "rank": 3
       },
       {
        "player": "Christian Kirk",
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 13,
-       "rank": 3
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 4
       },
       {
        "player": "Tyrone Tracy",
        "pos": "RB",
        "team": "NYG",
+       "status": "IR-R",
        "injury": "Hamstring",
        "ret_wk": 13,
+       "rank": 5
+      },
+      {
+       "player": "Isiah Pacheco",
+       "pos": "RB",
+       "team": "DET",
+       "status": "IR-R",
+       "injury": "Back",
+       "ret_wk": 14,
+       "note": "return moved Dec 28\u2192Dec 13 (W14, designated to return)",
        "rank": 6
+      },
+      {
+       "player": "TreVeyon Henderson",
+       "pos": "RB",
+       "team": "NE",
+       "injury": "Illness",
+       "ret_wk": 15,
+       "note": "back Dec 21 (W15)",
+       "rank": 7
       }
      ]
     },
@@ -517,8 +538,8 @@
        "team": "CLE",
        "status": "IR-NFI",
        "injury": "Personal",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 3
       },
       {
@@ -527,18 +548,18 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 4
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 5
       },
       {
        "player": "British Brooks",
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 7
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 8
       },
       {
        "player": "Trey Lance",
@@ -550,13 +571,21 @@
        "rank": 1
       },
       {
+       "player": "Tyler Goodson",
+       "pos": "RB",
+       "team": "DAL",
+       "injury": "Knee - ACL + MCL",
+       "ret_wk": 15,
+       "rank": 9
+      },
+      {
        "player": "Alec Ingold",
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
        "ret_wk": 13,
        "note": "return moved Nov 29\u2192Dec 6 (W13)",
-       "rank": 8
+       "rank": 10
       },
       {
        "player": "Tyjae Spears",
@@ -564,7 +593,7 @@
        "team": "TEN",
        "injury": "Knee",
        "ret_wk": 15,
-       "rank": 9
+       "rank": 11
       },
       {
        "player": "Josh Whyle",
@@ -588,7 +617,7 @@
        "team": "CLE",
        "injury": "Calf",
        "ret_wk": 15,
-       "rank": 10
+       "rank": 12
       },
       {
        "player": "Mo Alie-Cox",
@@ -604,23 +633,16 @@
        "team": "LAR",
        "injury": "Back",
        "ret_wk": 15,
-       "rank": 5
-      },
-      {
-       "player": "De'Zhaun Stribling",
-       "pos": "WR",
-       "team": "SF",
-       "injury": "Ankle",
-       "ret_wk": 14,
        "rank": 6
       },
       {
        "player": "Dyami Brown",
        "pos": "WR",
        "team": "WAS",
+       "status": "IR-R",
        "injury": "Calf",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "ret_wk": 13,
+       "note": "return moved Dec 13\u2192Dec 6 (W13, designated to return)",
        "rank": 7
       },
       {
@@ -628,7 +650,8 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 13,
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 8
       },
       {
@@ -637,7 +660,7 @@
        "team": "MIN",
        "injury": "Knee",
        "ret_wk": 13,
-       "rank": 11
+       "rank": 13
       },
       {
        "player": "Malik Willis",
@@ -653,7 +676,7 @@
        "team": "ATL",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 12
+       "rank": 14
       },
       {
        "player": "Zavier Scott",
@@ -661,7 +684,7 @@
        "team": "CHI",
        "injury": "Wrist",
        "ret_wk": 14,
-       "rank": 13
+       "rank": 15
       },
       {
        "player": "Dean Connors",
@@ -669,13 +692,21 @@
        "team": "LAR",
        "injury": "Hand",
        "ret_wk": 14,
-       "rank": 14
+       "rank": 16
       }
      ]
     },
     {
      "category": "Off IR Now (still available)",
      "players": [
+      {
+       "player": "Jonathon Brooks",
+       "pos": "RB",
+       "team": "CAR",
+       "ret_wk": "Active",
+       "note": "off IR, activated by Dec 3",
+       "rank": 17
+      },
       {
        "player": "Andrei Iosivas",
        "pos": "WR",
@@ -690,7 +721,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 15
+       "rank": 18
       },
       {
        "player": "Michael Pittman",
@@ -706,7 +737,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 27",
-       "rank": 16
+       "rank": 19
       },
       {
        "player": "Jack Bech",
@@ -746,7 +777,7 @@
        "team": "LAR",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 17
+       "rank": 20
       },
       {
        "player": "Demarcus Robinson",
@@ -770,7 +801,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 18
+       "rank": 21
       },
       {
        "player": "Eli Stowers",
@@ -838,6 +869,7 @@
        "player": "Tank Bigsby",
        "pos": "RB",
        "team": "PHI",
+       "status": "IR-R",
        "injury": "Abdomen",
        "ret_wk": 13,
        "note": "return moved to Nov 22 (W11)",
@@ -849,8 +881,7 @@
        "team": "KC",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 2,
-       "note": "return moved Dec 3\u2192Dec 13 (W14)"
+       "rank": 2
       },
       {
        "player": "Isaac Guerendo",
@@ -858,8 +889,8 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 3
       },
       {
@@ -867,16 +898,28 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 13,
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 2
       },
       {
        "player": "Tyrone Tracy",
        "pos": "RB",
        "team": "NYG",
+       "status": "IR-R",
        "injury": "Hamstring",
        "ret_wk": 13,
        "rank": 4
+      },
+      {
+       "player": "Isiah Pacheco",
+       "pos": "RB",
+       "team": "DET",
+       "status": "IR-R",
+       "injury": "Back",
+       "ret_wk": 14,
+       "note": "return moved Dec 28\u2192Dec 13 (W14, designated to return)",
+       "rank": 5
       }
      ]
     },
@@ -909,8 +952,8 @@
        "team": "CLE",
        "status": "IR-NFI",
        "injury": "Personal",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 3
       },
       {
@@ -919,8 +962,8 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 3
       },
       {
@@ -928,9 +971,9 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 5
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 6
       },
       {
        "player": "Trey Lance",
@@ -942,13 +985,21 @@
        "rank": 1
       },
       {
+       "player": "Tyler Goodson",
+       "pos": "RB",
+       "team": "DAL",
+       "injury": "Knee - ACL + MCL",
+       "ret_wk": 15,
+       "rank": 7
+      },
+      {
        "player": "Alec Ingold",
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
        "ret_wk": 13,
        "note": "return moved Nov 29\u2192Dec 6 (W13)",
-       "rank": 6
+       "rank": 8
       },
       {
        "player": "Tyjae Spears",
@@ -956,7 +1007,7 @@
        "team": "TEN",
        "injury": "Knee",
        "ret_wk": 15,
-       "rank": 7
+       "rank": 9
       },
       {
        "player": "Dontayvion Wicks",
@@ -988,7 +1039,7 @@
        "team": "CLE",
        "injury": "Calf",
        "ret_wk": 15,
-       "rank": 8
+       "rank": 10
       },
       {
        "player": "Mo Alie-Cox",
@@ -1010,9 +1061,10 @@
        "player": "Dyami Brown",
        "pos": "WR",
        "team": "WAS",
+       "status": "IR-R",
        "injury": "Calf",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "ret_wk": 13,
+       "note": "return moved Dec 13\u2192Dec 6 (W13, designated to return)",
        "rank": 6
       },
       {
@@ -1020,7 +1072,8 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 13,
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 7
       },
       {
@@ -1029,7 +1082,7 @@
        "team": "MIN",
        "injury": "Knee",
        "ret_wk": 13,
-       "rank": 9
+       "rank": 11
       },
       {
        "player": "Malik Willis",
@@ -1045,7 +1098,7 @@
        "team": "ATL",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 10
+       "rank": 12
       },
       {
        "player": "Zavier Scott",
@@ -1053,7 +1106,7 @@
        "team": "CHI",
        "injury": "Wrist",
        "ret_wk": 14,
-       "rank": 11
+       "rank": 13
       },
       {
        "player": "Dean Connors",
@@ -1061,7 +1114,7 @@
        "team": "LAR",
        "injury": "Hand",
        "ret_wk": 14,
-       "rank": 12
+       "rank": 14
       }
      ]
     },
@@ -1082,7 +1135,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 13
+       "rank": 15
       },
       {
        "player": "Tyler Badie",
@@ -1090,7 +1143,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 27",
-       "rank": 14
+       "rank": 16
       },
       {
        "player": "Beaux Collins",
@@ -1106,7 +1159,7 @@
        "team": "LAR",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 15
+       "rank": 17
       },
       {
        "player": "Demarcus Robinson",
@@ -1200,6 +1253,7 @@
        "player": "Tank Bigsby",
        "pos": "RB",
        "team": "PHI",
+       "status": "IR-R",
        "injury": "Abdomen",
        "ret_wk": 13,
        "note": "return moved to Nov 22 (W11)",
@@ -1211,8 +1265,7 @@
        "team": "KC",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 3,
-       "note": "return moved Dec 3\u2192Dec 13 (W14)"
+       "rank": 3
       },
       {
        "player": "Isaac Guerendo",
@@ -1220,8 +1273,8 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 4
       },
       {
@@ -1229,13 +1282,15 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 13,
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 2
       },
       {
        "player": "Tyrone Tracy",
        "pos": "RB",
        "team": "NYG",
+       "status": "IR-R",
        "injury": "Hamstring",
        "ret_wk": 13,
        "rank": 5
@@ -1271,8 +1326,8 @@
        "team": "CLE",
        "status": "IR-NFI",
        "injury": "Personal",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 3
       },
       {
@@ -1281,8 +1336,8 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 3
       },
       {
@@ -1290,8 +1345,8 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 6
       },
       {
@@ -1304,13 +1359,21 @@
        "rank": 1
       },
       {
+       "player": "Tyler Goodson",
+       "pos": "RB",
+       "team": "DAL",
+       "injury": "Knee - ACL + MCL",
+       "ret_wk": 15,
+       "rank": 7
+      },
+      {
        "player": "Alec Ingold",
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
        "ret_wk": 13,
        "note": "return moved Nov 29\u2192Dec 6 (W13)",
-       "rank": 7
+       "rank": 8
       },
       {
        "player": "Tyjae Spears",
@@ -1318,7 +1381,7 @@
        "team": "TEN",
        "injury": "Knee",
        "ret_wk": 15,
-       "rank": 8
+       "rank": 9
       },
       {
        "player": "Dontayvion Wicks",
@@ -1350,7 +1413,7 @@
        "team": "CLE",
        "injury": "Calf",
        "ret_wk": 15,
-       "rank": 9
+       "rank": 10
       },
       {
        "player": "Mo Alie-Cox",
@@ -1369,29 +1432,23 @@
        "rank": 5
       },
       {
-       "player": "De'Zhaun Stribling",
-       "pos": "WR",
-       "team": "SF",
-       "injury": "Ankle",
-       "ret_wk": 14,
-       "rank": 6
-      },
-      {
        "player": "Dyami Brown",
        "pos": "WR",
        "team": "WAS",
+       "status": "IR-R",
        "injury": "Calf",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 7
+       "ret_wk": 13,
+       "note": "return moved Dec 13\u2192Dec 6 (W13, designated to return)",
+       "rank": 6
       },
       {
        "player": "Joshua Palmer",
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 8
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 7
       },
       {
        "player": "Demond Claiborne",
@@ -1399,7 +1456,7 @@
        "team": "MIN",
        "injury": "Knee",
        "ret_wk": 13,
-       "rank": 10
+       "rank": 11
       },
       {
        "player": "Malik Willis",
@@ -1415,7 +1472,7 @@
        "team": "ATL",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 11
+       "rank": 12
       },
       {
        "player": "Zavier Scott",
@@ -1423,7 +1480,7 @@
        "team": "CHI",
        "injury": "Wrist",
        "ret_wk": 14,
-       "rank": 12
+       "rank": 13
       },
       {
        "player": "Dean Connors",
@@ -1431,7 +1488,7 @@
        "team": "LAR",
        "injury": "Hand",
        "ret_wk": 14,
-       "rank": 13
+       "rank": 14
       }
      ]
     },
@@ -1444,7 +1501,7 @@
        "team": "CIN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Raheim Sanders",
@@ -1452,7 +1509,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 14
+       "rank": 15
       },
       {
        "player": "Tyler Badie",
@@ -1460,7 +1517,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 27",
-       "rank": 15
+       "rank": 16
       },
       {
        "player": "Jack Bech",
@@ -1468,7 +1525,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 3",
-       "rank": 10
+       "rank": 9
       },
       {
        "player": "Pat Bryant",
@@ -1476,7 +1533,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 11
+       "rank": 10
       },
       {
        "player": "Beaux Collins",
@@ -1484,7 +1541,7 @@
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 12
+       "rank": 11
       },
       {
        "player": "Ronnie Rivers",
@@ -1492,7 +1549,7 @@
        "team": "LAR",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 16
+       "rank": 17
       },
       {
        "player": "Demarcus Robinson",
@@ -1500,7 +1557,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 13
+       "rank": 12
       },
       {
        "player": "Carter Runyon",
@@ -1540,7 +1597,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 14
+       "rank": 13
       },
       {
        "player": "Dont'e Thornton",
@@ -1548,7 +1605,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 15
+       "rank": 14
       }
      ]
     }
@@ -1586,6 +1643,7 @@
        "player": "Tank Bigsby",
        "pos": "RB",
        "team": "PHI",
+       "status": "IR-R",
        "injury": "Abdomen",
        "ret_wk": 13,
        "note": "return moved to Nov 22 (W11)",
@@ -1597,8 +1655,7 @@
        "team": "KC",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 3,
-       "note": "return moved Dec 3\u2192Dec 13 (W14)"
+       "rank": 3
       },
       {
        "player": "Isaac Guerendo",
@@ -1606,8 +1663,8 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 4
       },
       {
@@ -1625,16 +1682,28 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 13,
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 3
       },
       {
        "player": "Tyrone Tracy",
        "pos": "RB",
        "team": "NYG",
+       "status": "IR-R",
        "injury": "Hamstring",
        "ret_wk": 13,
        "rank": 5
+      },
+      {
+       "player": "Isiah Pacheco",
+       "pos": "RB",
+       "team": "DET",
+       "status": "IR-R",
+       "injury": "Back",
+       "ret_wk": 14,
+       "note": "return moved Dec 28\u2192Dec 13 (W14, designated to return)",
+       "rank": 6
       }
      ]
     },
@@ -1667,8 +1736,8 @@
        "team": "CLE",
        "status": "IR-NFI",
        "injury": "Personal",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 3
       },
       {
@@ -1677,8 +1746,8 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 4
       },
       {
@@ -1686,9 +1755,9 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
-       "rank": 6
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 7
       },
       {
        "player": "Trey Lance",
@@ -1700,13 +1769,21 @@
        "rank": 1
       },
       {
+       "player": "Tyler Goodson",
+       "pos": "RB",
+       "team": "DAL",
+       "injury": "Knee - ACL + MCL",
+       "ret_wk": 15,
+       "rank": 8
+      },
+      {
        "player": "Alec Ingold",
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
        "ret_wk": 13,
        "note": "return moved Nov 29\u2192Dec 6 (W13)",
-       "rank": 7
+       "rank": 9
       },
       {
        "player": "Tyjae Spears",
@@ -1714,7 +1791,7 @@
        "team": "TEN",
        "injury": "Knee",
        "ret_wk": 15,
-       "rank": 8
+       "rank": 10
       },
       {
        "player": "Dontayvion Wicks",
@@ -1746,7 +1823,7 @@
        "team": "CLE",
        "injury": "Calf",
        "ret_wk": 15,
-       "rank": 9
+       "rank": 11
       },
       {
        "player": "Mo Alie-Cox",
@@ -1765,29 +1842,23 @@
        "rank": 6
       },
       {
-       "player": "De'Zhaun Stribling",
-       "pos": "WR",
-       "team": "SF",
-       "injury": "Ankle",
-       "ret_wk": 14,
-       "rank": 7
-      },
-      {
        "player": "Dyami Brown",
        "pos": "WR",
        "team": "WAS",
+       "status": "IR-R",
        "injury": "Calf",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 8
+       "ret_wk": 13,
+       "note": "return moved Dec 13\u2192Dec 6 (W13, designated to return)",
+       "rank": 7
       },
       {
        "player": "Joshua Palmer",
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 13,
-       "rank": 9
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
+       "rank": 8
       },
       {
        "player": "Demond Claiborne",
@@ -1795,7 +1866,7 @@
        "team": "MIN",
        "injury": "Knee",
        "ret_wk": 13,
-       "rank": 10
+       "rank": 12
       },
       {
        "player": "Malik Willis",
@@ -1811,7 +1882,7 @@
        "team": "ATL",
        "injury": "Hamstring",
        "ret_wk": 14,
-       "rank": 11
+       "rank": 13
       },
       {
        "player": "Zavier Scott",
@@ -1819,7 +1890,7 @@
        "team": "CHI",
        "injury": "Wrist",
        "ret_wk": 14,
-       "rank": 12
+       "rank": 14
       },
       {
        "player": "Dean Connors",
@@ -1827,7 +1898,7 @@
        "team": "LAR",
        "injury": "Hand",
        "ret_wk": 14,
-       "rank": 13
+       "rank": 15
       }
      ]
     },
@@ -1840,7 +1911,7 @@
        "team": "CIN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 10
+       "rank": 9
       },
       {
        "player": "Raheim Sanders",
@@ -1848,7 +1919,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 30",
-       "rank": 14
+       "rank": 16
       },
       {
        "player": "Tyler Badie",
@@ -1856,7 +1927,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 27",
-       "rank": 15
+       "rank": 17
       },
       {
        "player": "Jack Bech",
@@ -1864,7 +1935,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 3",
-       "rank": 11
+       "rank": 10
       },
       {
        "player": "Mack Hollins",
@@ -1872,7 +1943,7 @@
        "team": "NE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 12
+       "rank": 11
       },
       {
        "player": "Pat Bryant",
@@ -1880,7 +1951,7 @@
        "team": "DEN",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 13
+       "rank": 12
       },
       {
        "player": "Beaux Collins",
@@ -1888,7 +1959,7 @@
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 14
+       "rank": 13
       },
       {
        "player": "Ronnie Rivers",
@@ -1896,7 +1967,7 @@
        "team": "LAR",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 16
+       "rank": 18
       },
       {
        "player": "Demarcus Robinson",
@@ -1904,7 +1975,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 15
+       "rank": 14
       },
       {
        "player": "Carter Runyon",
@@ -1920,7 +1991,7 @@
        "team": "CLE",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 17
+       "rank": 19
       },
       {
        "player": "Eli Stowers",
@@ -1952,7 +2023,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 16
+       "rank": 15
       },
       {
        "player": "Dont'e Thornton",
@@ -1960,7 +2031,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 17
+       "rank": 16
       }
      ]
     }
