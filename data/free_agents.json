@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "through_week": 12,
  "leagues": [
   {
@@ -25,6 +25,15 @@
       "status": "fa"
      },
      {
+      "player": "Deshaun Watson",
+      "team": "CLE",
+      "rank": 18,
+      "pts": 160.7,
+      "status": "drop",
+      "note": "dropped Thu 12/03",
+      "tag": "DROP"
+     },
+     {
       "player": "Jacoby Brissett",
       "team": "BAL",
       "rank": 19,
@@ -45,13 +54,6 @@
       "rank": 23,
       "pts": 130.3,
       "status": "fa"
-     },
-     {
-      "player": "Michael Penix Jr.",
-      "team": "ATL",
-      "rank": 24,
-      "pts": 125.3,
-      "status": "fa"
      }
     ],
     "WR": [
@@ -61,8 +63,7 @@
       "rank": 28,
       "pts": 95.7,
       "status": "drop",
-      "note": "dropped Wed 12/02",
-      "tag": "DROP"
+      "note": "dropped Wed 12/02"
      },
      {
       "player": "Michael Wilson",
@@ -88,13 +89,6 @@
       "status": "fa"
      },
      {
-      "player": "Darren Waller",
-      "team": "CAR",
-      "rank": 15,
-      "pts": 76.4,
-      "status": "fa"
-     },
-     {
       "player": "Juwan Johnson",
       "team": "NO",
       "rank": 20,
@@ -114,8 +108,15 @@
       "rank": 23,
       "pts": 60.8,
       "status": "drop",
-      "note": "dropped Wed 12/02",
-      "tag": "DROP"
+      "note": "dropped Wed 12/02"
+     },
+     {
+      "player": "Tyler Higbee",
+      "team": "LAR",
+      "rank": 24,
+      "pts": 60.1,
+      "status": "drop",
+      "note": "dropped Wed 12/02"
      }
     ]
    },
@@ -127,6 +128,14 @@
      "rank": 13,
      "pts": 192.1,
      "note": "dropped Wed 12/02"
+    },
+    {
+     "player": "Deshaun Watson",
+     "pos": "QB",
+     "team": "CLE",
+     "rank": 18,
+     "pts": 160.7,
+     "note": "dropped Thu 12/03"
     },
     {
      "player": "Aaron Rodgers",
@@ -148,8 +157,8 @@
      "player": "Tyler Higbee",
      "pos": "TE",
      "team": "LAR",
-     "rank": 28,
-     "pts": 55.8,
+     "rank": 24,
+     "pts": 60.1,
      "note": "dropped Wed 12/02"
     },
     {
@@ -175,8 +184,7 @@
       "rank": 11,
       "pts": 162.64,
       "status": "drop",
-      "note": "dropped Wed 12/02",
-      "tag": "DROP"
+      "note": "dropped Wed 12/02"
      },
      {
       "player": "Drake Maye",
@@ -191,8 +199,7 @@
       "rank": 18,
       "pts": 130.91,
       "status": "drop",
-      "note": "dropped Wed 12/02",
-      "tag": "DROP"
+      "note": "dropped Wed 12/02"
      },
      {
       "player": "Justin Herbert",
@@ -280,7 +287,7 @@
      {
       "player": "Mike Green",
       "team": "BAL",
-      "rank": 10,
+      "rank": 11,
       "pts": 59.0,
       "status": "fa"
      },
@@ -320,8 +327,7 @@
       "rank": 27,
       "pts": 86.0,
       "status": "drop",
-      "note": "dropped Wed 12/02",
-      "tag": "DROP"
+      "note": "dropped Wed 12/02"
      },
      {
       "player": "Kendal Daniels",
@@ -329,6 +335,15 @@
       "rank": 28,
       "pts": 82.0,
       "status": "fa"
+     },
+     {
+      "player": "Jack Gibbens",
+      "team": "ARI",
+      "rank": 30,
+      "pts": 81.0,
+      "status": "drop",
+      "note": "dropped Thu 12/03",
+      "tag": "DROP"
      }
     ],
     "DB": [
@@ -337,13 +352,6 @@
       "team": "BAL",
       "rank": 11,
       "pts": 78.0,
-      "status": "fa"
-     },
-     {
-      "player": "Josh Metellus",
-      "team": "MIN",
-      "rank": 12,
-      "pts": 77.0,
       "status": "fa"
      },
      {
@@ -372,6 +380,13 @@
       "team": "DET",
       "rank": 22,
       "pts": 70.0,
+      "status": "fa"
+     },
+     {
+      "player": "Michael Taaffe",
+      "team": "MIA",
+      "rank": 23,
+      "pts": 69.0,
       "status": "fa"
      }
     ]
@@ -416,6 +431,14 @@
      "rank": 27,
      "pts": 86.0,
      "note": "dropped Wed 12/02"
+    },
+    {
+     "player": "Jack Gibbens",
+     "pos": "LB",
+     "team": "ARI",
+     "rank": 30,
+     "pts": 81.0,
+     "note": "dropped Thu 12/03"
     }
    ]
   },
@@ -478,18 +501,14 @@
       "team": "BAL",
       "rank": 23,
       "pts": 57.8,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Darnell Washington",
       "team": "PIT",
       "rank": 24,
       "pts": 57.6,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Tyler Higbee",
@@ -507,24 +526,7 @@
      }
     ]
    },
-   "new_drops": [
-    {
-     "player": "Mark Andrews",
-     "pos": "TE",
-     "team": "BAL",
-     "rank": 23,
-     "pts": 57.8,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Darnell Washington",
-     "pos": "TE",
-     "team": "PIT",
-     "rank": 24,
-     "pts": 57.6,
-     "note": "dropped since 11/24"
-    }
-   ]
+   "new_drops": []
   },
   {
    "league": "Brews and Q's",
@@ -538,9 +540,8 @@
       "team": "LAR",
       "rank": 13,
       "pts": 226.85,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa",
+      "injury": "Questionable"
      },
      {
       "player": "Geno Smith",
@@ -554,18 +555,14 @@
       "team": "FA",
       "rank": 16,
       "pts": 205.15,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Bo Nix",
       "team": "DEN",
       "rank": 18,
       "pts": 189.85,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Jacoby Brissett",
@@ -598,9 +595,7 @@
       "team": "DAL",
       "rank": 29,
       "pts": 66.0,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      }
     ],
     "TE": [
@@ -646,60 +641,12 @@
       "team": "CAR",
       "rank": 24,
       "pts": 42.5,
-      "status": "fa"
+      "status": "fa",
+      "injury": "Questionable"
      }
     ]
    },
-   "new_drops": [
-    {
-     "player": "Matthew Stafford",
-     "pos": "QB",
-     "team": "LAR",
-     "rank": 13,
-     "pts": 226.85,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Aaron Rodgers",
-     "pos": "QB",
-     "team": "FA",
-     "rank": 16,
-     "pts": 205.15,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Bo Nix",
-     "pos": "QB",
-     "team": "DEN",
-     "rank": 18,
-     "pts": 189.85,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Justin Herbert",
-     "pos": "QB",
-     "team": "LAC",
-     "rank": 23,
-     "pts": 155.85,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Mark Andrews",
-     "pos": "TE",
-     "team": "BAL",
-     "rank": 27,
-     "pts": 37.3,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Ryan Flournoy",
-     "pos": "WR",
-     "team": "DAL",
-     "rank": 29,
-     "pts": 66.0,
-     "note": "dropped since 11/24"
-    }
-   ]
+   "new_drops": []
   },
   {
    "league": "Tomball Never Dies",
@@ -758,9 +705,7 @@
       "team": "NYJ",
       "rank": 19,
       "pts": 129.0,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Alvin Kamara",
@@ -792,9 +737,7 @@
       "team": "DAL",
       "rank": 28,
       "pts": 105.0,
-      "status": "drop",
-      "note": "dropped since 11/24",
-      "tag": "DROP"
+      "status": "fa"
      }
     ],
     "TE": [
@@ -803,7 +746,8 @@
       "team": "PIT",
       "rank": 9,
       "pts": 99.5,
-      "status": "fa"
+      "status": "fa",
+      "injury": "Questionable"
      },
      {
       "player": "Mike Gesicki",
@@ -844,24 +788,7 @@
      }
     ]
    },
-   "new_drops": [
-    {
-     "player": "Braelon Allen",
-     "pos": "RB",
-     "team": "NYJ",
-     "rank": 19,
-     "pts": 129.0,
-     "note": "dropped since 11/24"
-    },
-    {
-     "player": "Ryan Flournoy",
-     "pos": "WR",
-     "team": "DAL",
-     "rank": 28,
-     "pts": 105.0,
-     "note": "dropped since 11/24"
-    }
-   ]
+   "new_drops": []
   }
  ]
 }
