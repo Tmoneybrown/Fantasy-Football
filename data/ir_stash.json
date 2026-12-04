@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "graphic_date": "2026-12-03",
+ "updated": "2026-12-04",
+ "graphic_date": "2026-12-04",
  "weeks": {
   "W13": "Dec 3-7",
   "W14": "Dec 10-14",
@@ -92,8 +92,8 @@
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 2
       },
       {
@@ -130,8 +130,8 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 1
       },
       {
@@ -147,8 +147,8 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 7
       },
       {
@@ -231,7 +231,8 @@
        "pos": "RB",
        "team": "MIN",
        "injury": "Knee",
-       "ret_wk": 13,
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 10
       },
       {
@@ -528,8 +529,8 @@
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 2
       },
       {
@@ -566,8 +567,8 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 1
       },
       {
@@ -583,8 +584,8 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 10
       },
       {
@@ -659,7 +660,8 @@
        "pos": "RB",
        "team": "MIN",
        "injury": "Knee",
-       "ret_wk": 13,
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 13
       },
       {
@@ -942,8 +944,8 @@
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 2
       },
       {
@@ -980,8 +982,8 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 1
       },
       {
@@ -997,8 +999,8 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 8
       },
       {
@@ -1081,7 +1083,8 @@
        "pos": "RB",
        "team": "MIN",
        "injury": "Knee",
-       "ret_wk": 13,
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 11
       },
       {
@@ -1316,8 +1319,8 @@
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 2
       },
       {
@@ -1354,8 +1357,8 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 1
       },
       {
@@ -1371,8 +1374,8 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 8
       },
       {
@@ -1455,7 +1458,8 @@
        "pos": "RB",
        "team": "MIN",
        "injury": "Knee",
-       "ret_wk": 13,
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 11
       },
       {
@@ -1726,8 +1730,8 @@
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6",
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 2
       },
       {
@@ -1764,8 +1768,8 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 1
       },
       {
@@ -1781,8 +1785,8 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 13,
-       "note": "return moved Nov 29\u2192Dec 6 (W13)",
+       "ret_wk": 14,
+       "note": "return moved Dec 6\u2192Dec 13 (W14)",
        "rank": 9
       },
       {
@@ -1865,7 +1869,8 @@
        "pos": "RB",
        "team": "MIN",
        "injury": "Knee",
-       "ret_wk": 13,
+       "ret_wk": 15,
+       "note": "return moved Dec 6\u2192Dec 20 (W15)",
        "rank": 12
       },
       {
