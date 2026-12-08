@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-01",
-  "weeks": "13-15",
+  "updated": "2026-12-08",
+  "weeks": "14-16",
   "leagues": [
     {
       "league": "PCD",
       "team": "Travis Brown*",
       "platform": "Sleeper",
-      "status": "orange",
-      "summary": "Covered all three weeks",
+      "status": "green",
+      "summary": "No bye problems; no starters on bye",
       "items": [
-        {
-          "week": 13,
-          "slot": null,
-          "issue": "Jonathan Taylor (IND) is on bye",
-          "suggestion": "Covered: Skattebo and Coleman at RB, Kamara and Shakir available for FLEX. Kyren Williams and Skattebo are questionable, so watch them. No move needed",
-          "severity": "orange"
-        },
         {
           "week": 14,
           "slot": null,
           "issue": "No starters on bye (ARI, DAL off)",
-          "suggestion": "No move needed",
+          "suggestion": "No move needed. Kyren Williams and Jameson Williams are questionable, so watch them; Kamara is the healthy bench RB",
           "severity": "green"
         },
         {
           "week": 15,
           "slot": null,
           "issue": "No teams on bye in W15",
+          "suggestion": "No move needed",
+          "severity": "green"
+        },
+        {
+          "week": 16,
+          "slot": null,
+          "issue": "No teams on bye in W16",
           "suggestion": "No move needed",
           "severity": "green"
         }
@@ -37,27 +37,27 @@
       "team": "Travis***",
       "platform": "MFL",
       "status": "red",
-      "summary": "W13 LB hole; only one DB all three weeks",
+      "summary": "Only one DB on the roster all three weeks; Lamb off W14",
       "items": [
-        {
-          "week": 13,
-          "slot": "LB",
-          "issue": "Derrick Henry, Trenton Simpson (LB) and backup QB Jacoby Brissett (all BAL) are on bye, leaving Drake Thomas as your only LB. Xavier Watts is still your only DB and the lineup needs two",
-          "suggestion": "RB is covered by Coleman and Rodriguez. Add an LB now: Kendal Daniels (ATL, 82) or Jeremiah Trotter Jr. (PHI, 80), both past their byes. DB: Josh Metellus (MIN, 77) or Jaquan Brisker (PIT, 73)",
-          "severity": "red"
-        },
         {
           "week": 14,
           "slot": "DB",
-          "issue": "CeeDee Lamb (DAL) is on bye; DB hole still open",
-          "suggestion": "Olave, Jameson Williams and Deebo cover WR. Same DB fix: Metellus or Brisker",
+          "issue": "CeeDee Lamb (DAL) is on bye, and Xavier Watts is still your only DB (the lineup needs two)",
+          "suggestion": "Olave, Jameson Williams and Deebo cover WR. Add a DB now: Chris Johnson (MIA, 79), Ji'Ayir Brown (SF, 78), Chuck Clark (DET, 78) or Jaquan Brisker (PIT, 77), all past their byes",
           "severity": "red"
         },
         {
           "week": 15,
           "slot": "DB",
           "issue": "No byes, but still only one DB",
-          "suggestion": "Same DB fix: Metellus or Brisker",
+          "suggestion": "Same DB fix: Chris Johnson, Ji'Ayir Brown, Chuck Clark or Brisker",
+          "severity": "red"
+        },
+        {
+          "week": 16,
+          "slot": "DB",
+          "issue": "No byes, but still only one DB",
+          "suggestion": "Same DB fix",
           "severity": "red"
         }
       ]
@@ -67,20 +67,13 @@
       "team": "Purdy Good***",
       "platform": "ESPN",
       "status": "red",
-      "summary": "W14 TE hole, three starters off",
+      "summary": "W14 TE hole, three players off",
       "items": [
-        {
-          "week": 13,
-          "slot": null,
-          "issue": "No starters on bye (backup QB Fernando Mendoza, LV, is off)",
-          "suggestion": "No move needed. Purdy is out, so keep Mahomes at QB",
-          "severity": "green"
-        },
         {
           "week": 14,
           "slot": "TE",
           "issue": "Trey McBride (ARI), your only TE, plus CeeDee Lamb and Ryan Flournoy (both DAL) are on bye",
-          "suggestion": "Diggs and Pat Bryant at WR, Woody Marks at FLEX (thin). Plan a short-term TE pickup: Hunter Henry (NE, 73.6) or Greg Dulcich (MIA, 57.5). Optional WR: Malachi Fields (NYG, 77.5)",
+          "suggestion": "Diggs and Malachi Fields at WR, Woody Marks at FLEX. Plan a short-term TE pickup: Hunter Henry (NE, 83.9) or Eli Raridon (NE, 65.1). Optional WR: Elic Ayomanor (TEN, 67.4)",
           "severity": "red"
         },
         {
@@ -89,34 +82,41 @@
           "issue": "No teams on bye in W15",
           "suggestion": "No move needed",
           "severity": "green"
+        },
+        {
+          "week": 16,
+          "slot": null,
+          "issue": "No teams on bye in W16",
+          "suggestion": "No move needed",
+          "severity": "green"
         }
       ]
     },
     {
       "league": "Brews",
-      "team": "Action Jackson",
+      "team": "The Gofffather",
       "platform": "ESPN",
-      "status": "red",
-      "summary": "W13 K hole",
+      "status": "orange",
+      "summary": "W14 Lamb off, covered",
       "items": [
-        {
-          "week": 13,
-          "slot": "K",
-          "issue": "Jason Sanders (NYJ), your only kicker, and Jonathan Taylor (IND) are on bye",
-          "suggestion": "Chase Brown and Monangai cover RB, Metcalf at FLEX. Plan a short-term kicker pickup: Chris Boswell (PIT, 133.5), Drew Stevens (WAS, 129.5) or Chase McLaughlin (TB, 123.9)",
-          "severity": "red"
-        },
         {
           "week": 14,
           "slot": null,
-          "issue": "CeeDee Lamb (DAL) is on bye",
-          "suggestion": "Covered: Deebo and Metcalf at WR, Monangai at FLEX. No move needed",
+          "issue": "CeeDee Lamb (DAL) is on bye and Deebo Samuel is Out",
+          "suggestion": "Covered: Metcalf and McConkey at WR, Monangai at FLEX. Optional WR depth: Devaughn Vele (NO, 81.2). No move required",
           "severity": "orange"
         },
         {
           "week": 15,
           "slot": null,
           "issue": "No teams on bye in W15",
+          "suggestion": "No move needed",
+          "severity": "green"
+        },
+        {
+          "week": 16,
+          "slot": null,
+          "issue": "No teams on bye in W16",
           "suggestion": "No move needed",
           "severity": "green"
         }
@@ -126,27 +126,27 @@
       "league": "Tomball",
       "team": "Baby Back Gibbs*",
       "platform": "ESPN",
-      "status": "red",
-      "summary": "W13 TE hole",
+      "status": "green",
+      "summary": "No bye problems; no players on bye",
       "items": [
-        {
-          "week": 13,
-          "slot": "TE",
-          "issue": "Tyler Warren (IND), your only TE, and Derrick Henry (BAL) are on bye",
-          "suggestion": "Gibbs and Coleman at RB, Skattebo at FLEX. Plan a short-term TE pickup: Pat Freiermuth (PIT, 100.6), Mike Gesicki (CIN, 96.9) or Dalton Schultz (HOU, 96.2)",
-          "severity": "red"
-        },
         {
           "week": 14,
           "slot": null,
-          "issue": "Bench WR Ryan Flournoy (DAL) is on bye",
-          "suggestion": "Starters unaffected. No move needed",
+          "issue": "No players on bye (ARI, DAL off)",
+          "suggestion": "No move needed. Gibbs and Tank Dell are questionable; Montgomery and Croskey-Merritt are healthy bench backups",
           "severity": "green"
         },
         {
           "week": 15,
           "slot": null,
           "issue": "No teams on bye in W15",
+          "suggestion": "No move needed",
+          "severity": "green"
+        },
+        {
+          "week": 16,
+          "slot": null,
+          "issue": "No teams on bye in W16",
           "suggestion": "No move needed",
           "severity": "green"
         }
