@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "graphic_date": "2026-12-08",
+ "updated": "2026-12-09",
+ "graphic_date": "2026-12-09",
  "weeks": {
   "W14": "Dec 10-14",
   "W15": "Dec 17-21",
@@ -2032,20 +2032,12 @@
        "rank": 13
       },
       {
-       "player": "Pat Bryant",
-       "pos": "WR",
-       "team": "DEN",
-       "ret_wk": "Active",
-       "note": "off IR, activated by Nov 9",
-       "rank": 14
-      },
-      {
        "player": "Beaux Collins",
        "pos": "WR",
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 15
+       "rank": 14
       },
       {
        "player": "Ronnie Rivers",
@@ -2061,7 +2053,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 16
+       "rank": 15
       },
       {
        "player": "Carter Runyon",
@@ -2109,7 +2101,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 17
+       "rank": 16
       },
       {
        "player": "Dont'e Thornton",
@@ -2117,7 +2109,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 18
+       "rank": 17
       }
      ]
     }
