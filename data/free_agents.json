@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "through_week": 13,
  "leagues": [
   {
@@ -64,13 +64,6 @@
     ],
     "TE": [
      {
-      "player": "Pat Freiermuth",
-      "team": "PIT",
-      "rank": 9,
-      "pts": 94.9,
-      "status": "fa"
-     },
-     {
       "player": "Michael Mayer",
       "team": "LV",
       "rank": 14,
@@ -104,6 +97,13 @@
       "rank": 25,
       "pts": 63.5,
       "status": "fa"
+     },
+     {
+      "player": "Tommy Tremble",
+      "team": "CAR",
+      "rank": 26,
+      "pts": 62.5,
+      "status": "fa"
      }
     ]
    },
@@ -115,14 +115,6 @@
      "rank": 20,
      "pts": 160.7,
      "note": "dropped Thu 12/03"
-    },
-    {
-     "player": "Mark Andrews",
-     "pos": "TE",
-     "team": "BAL",
-     "rank": 27,
-     "pts": 60.8,
-     "note": "dropped Wed 12/02"
     }
    ]
   },
@@ -138,8 +130,7 @@
       "team": "NO",
       "rank": 13,
       "pts": 162.64,
-      "status": "drop",
-      "note": "dropped Wed 12/02"
+      "status": "fa"
      },
      {
       "player": "Drake Maye",
@@ -153,8 +144,16 @@
       "team": "CLE",
       "rank": 20,
       "pts": 130.91,
+      "status": "fa"
+     },
+     {
+      "player": "Jacoby Brissett",
+      "team": "BAL",
+      "rank": 22,
+      "pts": 125.37,
       "status": "drop",
-      "note": "dropped Wed 12/02"
+      "note": "dropped Wed 12/09",
+      "tag": "DROP"
      },
      {
       "player": "Justin Herbert",
@@ -168,13 +167,6 @@
       "team": "MIA",
       "rank": 25,
       "pts": 96.12,
-      "status": "fa"
-     },
-     {
-      "player": "Michael Penix Jr.",
-      "team": "ATL",
-      "rank": 26,
-      "pts": 95.75,
       "status": "fa"
      }
     ],
@@ -197,6 +189,15 @@
      }
     ],
     "TE": [
+     {
+      "player": "Travis Kelce",
+      "team": "KC",
+      "rank": 5,
+      "pts": 100.2,
+      "status": "drop",
+      "note": "dropped Wed 12/09",
+      "tag": "DROP"
+     },
      {
       "player": "Harold Fannin",
       "team": "CLE",
@@ -231,13 +232,6 @@
       "rank": 15,
       "pts": 60.3,
       "status": "fa"
-     },
-     {
-      "player": "AJ Barner",
-      "team": "SEA",
-      "rank": 16,
-      "pts": 58.9,
-      "status": "fa"
      }
     ],
     "DL": [
@@ -256,11 +250,13 @@
       "status": "fa"
      },
      {
-      "player": "Mike Green",
-      "team": "BAL",
-      "rank": 15,
-      "pts": 59.0,
-      "status": "fa"
+      "player": "Andrew Van Ginkel",
+      "team": "MIN",
+      "rank": 12,
+      "pts": 62.0,
+      "status": "drop",
+      "note": "dropped Wed 12/09",
+      "tag": "DROP"
      },
      {
       "player": "Josh Hines-Allen",
@@ -290,8 +286,7 @@
       "team": "NE",
       "rank": 20,
       "pts": 98.0,
-      "status": "drop",
-      "note": "dropped Wed 12/02"
+      "status": "fa"
      },
      {
       "player": "Jack Gibbens",
@@ -356,44 +351,28 @@
    },
    "new_drops": [
     {
-     "player": "Tyler Shough",
-     "pos": "QB",
-     "team": "NO",
-     "rank": 13,
-     "pts": 162.64,
-     "note": "dropped Wed 12/02"
-    },
-    {
-     "player": "Deshaun Watson",
-     "pos": "QB",
-     "team": "CLE",
-     "rank": 20,
-     "pts": 130.91,
-     "note": "dropped Wed 12/02"
-    },
-    {
-     "player": "Christian Elliss",
-     "pos": "LB",
-     "team": "NE",
-     "rank": 20,
-     "pts": 98.0,
-     "note": "dropped Wed 12/02"
-    },
-    {
-     "player": "Colston Loveland",
+     "player": "Travis Kelce",
      "pos": "TE",
-     "team": "CHI",
-     "rank": 21,
-     "pts": 55.7,
-     "note": "dropped Wed 12/02"
+     "team": "KC",
+     "rank": 5,
+     "pts": 100.2,
+     "note": "dropped Wed 12/09"
     },
     {
-     "player": "Dallas Goedert",
-     "pos": "TE",
-     "team": "PHI",
-     "rank": 25,
-     "pts": 48.7,
-     "note": "dropped Wed 12/02"
+     "player": "Andrew Van Ginkel",
+     "pos": "DL",
+     "team": "MIN",
+     "rank": 12,
+     "pts": 62.0,
+     "note": "dropped Wed 12/09"
+    },
+    {
+     "player": "Jacoby Brissett",
+     "pos": "QB",
+     "team": "BAL",
+     "rank": 22,
+     "pts": 125.37,
+     "note": "dropped Wed 12/09"
     },
     {
      "player": "Daniel Jones",
@@ -452,13 +431,6 @@
     ],
     "TE": [
      {
-      "player": "Mike Gesicki",
-      "team": "CIN",
-      "rank": 12,
-      "pts": 85.6,
-      "status": "fa"
-     },
-     {
       "player": "Darnell Washington",
       "team": "PIT",
       "rank": 25,
@@ -480,6 +452,15 @@
       "status": "fa"
      },
      {
+      "player": "Greg Dulcich",
+      "team": "MIA",
+      "rank": 28,
+      "pts": 60.5,
+      "status": "drop",
+      "note": "dropped since 12/09",
+      "tag": "DROP"
+     },
+     {
       "player": "Tyler Higbee",
       "team": "LAR",
       "rank": 29,
@@ -488,7 +469,16 @@
      }
     ]
    },
-   "new_drops": []
+   "new_drops": [
+    {
+     "player": "Greg Dulcich",
+     "pos": "TE",
+     "team": "MIA",
+     "rank": 28,
+     "pts": 60.5,
+     "note": "dropped since 12/09"
+    }
+   ]
   },
   {
    "league": "Brews and Q's",
@@ -502,8 +492,7 @@
       "team": "LAR",
       "rank": 13,
       "pts": 245.35,
-      "status": "fa",
-      "injury": "Questionable"
+      "status": "fa"
      },
      {
       "player": "Geno Smith",
@@ -544,13 +533,6 @@
     ],
     "TE": [
      {
-      "player": "AJ Barner",
-      "team": "SEA",
-      "rank": 14,
-      "pts": 58.9,
-      "status": "fa"
-     },
-     {
       "player": "Eli Raridon",
       "team": "NE",
       "rank": 20,
@@ -585,27 +567,17 @@
       "pts": 47.7,
       "status": "fa",
       "injury": "Questionable"
+     },
+     {
+      "player": "Tommy Tremble",
+      "team": "CAR",
+      "rank": 26,
+      "pts": 47.0,
+      "status": "fa"
      }
     ]
    },
-   "new_drops": [
-    {
-     "player": "Sam Darnold",
-     "pos": "QB",
-     "team": "SEA",
-     "rank": 24,
-     "pts": 157.9,
-     "note": "dropped since 12/08"
-    },
-    {
-     "player": "Tyler Higbee",
-     "pos": "TE",
-     "team": "LAR",
-     "rank": 27,
-     "pts": 43.1,
-     "note": "dropped since 12/08"
-    }
-   ]
+   "new_drops": []
   },
   {
    "league": "Tomball Never Dies",
@@ -664,22 +636,13 @@
       "team": "ARI",
       "rank": 22,
       "pts": 138.8,
-      "status": "drop",
-      "note": "dropped since 12/08",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Braelon Allen",
       "team": "NYJ",
       "rank": 23,
       "pts": 137.4,
-      "status": "fa"
-     },
-     {
-      "player": "Justice Hill",
-      "team": "BAL",
-      "rank": 29,
-      "pts": 102.0,
       "status": "fa"
      },
      {
@@ -713,9 +676,7 @@
       "team": "BUF",
       "rank": 10,
       "pts": 113.1,
-      "status": "drop",
-      "note": "dropped since 12/08",
-      "tag": "DROP"
+      "status": "fa"
      },
      {
       "player": "Michael Mayer",
@@ -729,7 +690,17 @@
       "team": "CAR",
       "rank": 13,
       "pts": 103.0,
-      "status": "fa"
+      "status": "fa",
+      "injury": "Questionable"
+     },
+     {
+      "player": "Tucker Kraft",
+      "team": "GB",
+      "rank": 15,
+      "pts": 100.4,
+      "status": "drop",
+      "note": "dropped since 12/09",
+      "tag": "DROP"
      },
      {
       "player": "Mike Gesicki",
@@ -737,32 +708,17 @@
       "rank": 16,
       "pts": 99.1,
       "status": "fa"
-     },
-     {
-      "player": "Dalton Schultz",
-      "team": "HOU",
-      "rank": 17,
-      "pts": 97.7,
-      "status": "fa"
      }
     ]
    },
    "new_drops": [
     {
-     "player": "Dalton Kincaid",
+     "player": "Tucker Kraft",
      "pos": "TE",
-     "team": "BUF",
-     "rank": 10,
-     "pts": 113.1,
-     "note": "dropped since 12/08"
-    },
-    {
-     "player": "Tyler Allgeier",
-     "pos": "RB",
-     "team": "ARI",
-     "rank": 22,
-     "pts": 138.8,
-     "note": "dropped since 12/08"
+     "team": "GB",
+     "rank": 15,
+     "pts": 100.4,
+     "note": "dropped since 12/09"
     }
    ]
   }
