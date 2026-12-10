@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "graphic_date": "2026-12-09",
+ "updated": "2026-12-10",
+ "graphic_date": "2026-12-10",
  "weeks": {
   "W14": "Dec 10-14",
   "W15": "Dec 17-21",
@@ -39,7 +39,7 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -48,7 +48,7 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -56,7 +56,7 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -75,23 +75,13 @@
      "category": "Deeper Options",
      "players": [
       {
-       "player": "Caleb Lohner",
-       "pos": "TE",
-       "team": "DEN",
-       "status": "IR-R",
-       "injury": "Foot",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 1
-      },
-      {
        "player": "Tip Reiman",
        "pos": "TE",
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 2
+       "rank": 1
       },
       {
        "player": "Joe Royer",
@@ -100,7 +90,7 @@
        "status": "IR-NFI",
        "injury": "Personal",
        "ret_wk": 15,
-       "rank": 3
+       "rank": 2
       },
       {
        "player": "Mason Tipton",
@@ -116,7 +106,7 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 5
       },
       {
@@ -124,7 +114,7 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -140,7 +130,7 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 7
       },
       {
@@ -165,7 +155,7 @@
        "team": "GB",
        "injury": "Concussion",
        "ret_wk": 15,
-       "rank": 4
+       "rank": 3
       },
       {
        "player": "Jared Wiley",
@@ -173,7 +163,7 @@
        "team": "KC",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 5
+       "rank": 4
       },
       {
        "player": "Michael Burton",
@@ -189,7 +179,7 @@
        "team": "IND",
        "injury": "Groin",
        "ret_wk": 15,
-       "rank": 6
+       "rank": 5
       },
       {
        "player": "Jordan Whittington",
@@ -213,7 +203,7 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 6
       },
       {
@@ -228,6 +218,7 @@
        "player": "Malik Willis",
        "pos": "QB",
        "team": "MIA",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "rank": 3
@@ -237,7 +228,7 @@
        "pos": "RB",
        "team": "ATL",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 11
       },
       {
@@ -245,7 +236,7 @@
        "pos": "RB",
        "team": "CHI",
        "injury": "Wrist",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 12
       },
       {
@@ -328,12 +319,20 @@
        "rank": 17
       },
       {
+       "player": "Jack Bech",
+       "pos": "WR",
+       "team": "LV",
+       "ret_wk": "Active",
+       "note": "off IR, activated by Nov 3",
+       "rank": 11
+      },
+      {
        "player": "Mack Hollins",
        "pos": "WR",
        "team": "NE",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 11
+       "rank": 12
       },
       {
        "player": "Beaux Collins",
@@ -341,7 +340,7 @@
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 12
+       "rank": 13
       },
       {
        "player": "Ronnie Rivers",
@@ -357,7 +356,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 13
+       "rank": 14
       },
       {
        "player": "Carter Runyon",
@@ -365,7 +364,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 5",
-       "rank": 7
+       "rank": 6
       },
       {
        "player": "Eli Stowers",
@@ -373,7 +372,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 8
+       "rank": 7
       },
       {
        "player": "Grant Calcaterra",
@@ -381,7 +380,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Dillon Gabriel",
@@ -397,7 +396,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 14
+       "rank": 15
       },
       {
        "player": "Dont'e Thornton",
@@ -405,7 +404,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 15
+       "rank": 16
       }
      ]
     }
@@ -444,7 +443,7 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -453,7 +452,7 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 4
       },
       {
@@ -470,7 +469,7 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -506,23 +505,13 @@
      "category": "Deeper Options",
      "players": [
       {
-       "player": "Caleb Lohner",
-       "pos": "TE",
-       "team": "DEN",
-       "status": "IR-R",
-       "injury": "Foot",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 1
-      },
-      {
        "player": "Tip Reiman",
        "pos": "TE",
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 2
+       "rank": 1
       },
       {
        "player": "Joe Royer",
@@ -531,7 +520,7 @@
        "status": "IR-NFI",
        "injury": "Personal",
        "ret_wk": 15,
-       "rank": 3
+       "rank": 2
       },
       {
        "player": "Mason Tipton",
@@ -547,7 +536,7 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 8
       },
       {
@@ -555,7 +544,7 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -571,7 +560,7 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 10
       },
       {
@@ -588,7 +577,7 @@
        "team": "GB",
        "injury": "Concussion",
        "ret_wk": 15,
-       "rank": 4
+       "rank": 3
       },
       {
        "player": "Jared Wiley",
@@ -596,7 +585,7 @@
        "team": "KC",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 5
+       "rank": 4
       },
       {
        "player": "Michael Burton",
@@ -612,7 +601,7 @@
        "team": "IND",
        "injury": "Groin",
        "ret_wk": 15,
-       "rank": 6
+       "rank": 5
       },
       {
        "player": "Jordan Whittington",
@@ -636,7 +625,7 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 6
       },
       {
@@ -651,6 +640,7 @@
        "player": "Malik Willis",
        "pos": "QB",
        "team": "MIA",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "rank": 2
@@ -660,7 +650,7 @@
        "pos": "RB",
        "team": "ATL",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 14
       },
       {
@@ -668,7 +658,7 @@
        "pos": "RB",
        "team": "CHI",
        "injury": "Wrist",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 15
       },
       {
@@ -701,6 +691,7 @@
        "player": "Tyler Loop",
        "pos": "K",
        "team": "BAL",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "note": "back Dec 13 (W14)",
@@ -792,20 +783,12 @@
        "rank": 14
       },
       {
-       "player": "Pat Bryant",
-       "pos": "WR",
-       "team": "DEN",
-       "ret_wk": "Active",
-       "note": "off IR, activated by Nov 9",
-       "rank": 15
-      },
-      {
        "player": "Beaux Collins",
        "pos": "WR",
        "team": "ATL",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 16
+       "rank": 15
       },
       {
        "player": "Ronnie Rivers",
@@ -821,7 +804,7 @@
        "team": "SF",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 9",
-       "rank": 17
+       "rank": 16
       },
       {
        "player": "Carter Runyon",
@@ -829,7 +812,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 5",
-       "rank": 7
+       "rank": 6
       },
       {
        "player": "Dylan Sampson",
@@ -845,7 +828,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 8
+       "rank": 7
       },
       {
        "player": "Grant Calcaterra",
@@ -853,7 +836,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Dillon Gabriel",
@@ -869,7 +852,7 @@
        "team": "TB",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 18
+       "rank": 17
       },
       {
        "player": "Dont'e Thornton",
@@ -877,7 +860,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 28",
-       "rank": 19
+       "rank": 18
       }
      ]
     }
@@ -906,7 +889,7 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -915,7 +898,7 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -923,7 +906,7 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -951,23 +934,13 @@
      "category": "Deeper Options",
      "players": [
       {
-       "player": "Caleb Lohner",
-       "pos": "TE",
-       "team": "DEN",
-       "status": "IR-R",
-       "injury": "Foot",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 1
-      },
-      {
        "player": "Tip Reiman",
        "pos": "TE",
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 2
+       "rank": 1
       },
       {
        "player": "Joe Royer",
@@ -976,7 +949,7 @@
        "status": "IR-NFI",
        "injury": "Personal",
        "ret_wk": 15,
-       "rank": 3
+       "rank": 2
       },
       {
        "player": "Mason Tipton",
@@ -992,7 +965,7 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 6
       },
       {
@@ -1000,7 +973,7 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -1016,7 +989,7 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 8
       },
       {
@@ -1041,7 +1014,7 @@
        "team": "GB",
        "injury": "Concussion",
        "ret_wk": 15,
-       "rank": 4
+       "rank": 3
       },
       {
        "player": "Jared Wiley",
@@ -1049,7 +1022,7 @@
        "team": "KC",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 5
+       "rank": 4
       },
       {
        "player": "Michael Burton",
@@ -1065,7 +1038,7 @@
        "team": "IND",
        "injury": "Groin",
        "ret_wk": 15,
-       "rank": 6
+       "rank": 5
       },
       {
        "player": "Jordan Whittington",
@@ -1080,7 +1053,7 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 5
       },
       {
@@ -1095,6 +1068,7 @@
        "player": "Malik Willis",
        "pos": "QB",
        "team": "MIA",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "rank": 2
@@ -1104,7 +1078,7 @@
        "pos": "RB",
        "team": "ATL",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 12
       },
       {
@@ -1112,7 +1086,7 @@
        "pos": "RB",
        "team": "CHI",
        "injury": "Wrist",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 13
       },
       {
@@ -1145,6 +1119,7 @@
        "player": "Tyler Loop",
        "pos": "K",
        "team": "BAL",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "note": "back Dec 13 (W14)",
@@ -1225,7 +1200,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 5",
-       "rank": 7
+       "rank": 6
       },
       {
        "player": "Eli Stowers",
@@ -1233,7 +1208,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 8
+       "rank": 7
       },
       {
        "player": "Grant Calcaterra",
@@ -1241,7 +1216,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Dillon Gabriel",
@@ -1313,7 +1288,7 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -1322,7 +1297,7 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 4
       },
       {
@@ -1330,7 +1305,7 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -1349,23 +1324,13 @@
      "category": "Deeper Options",
      "players": [
       {
-       "player": "Caleb Lohner",
-       "pos": "TE",
-       "team": "DEN",
-       "status": "IR-R",
-       "injury": "Foot",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 1
-      },
-      {
        "player": "Tip Reiman",
        "pos": "TE",
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 2
+       "rank": 1
       },
       {
        "player": "Joe Royer",
@@ -1374,7 +1339,7 @@
        "status": "IR-NFI",
        "injury": "Personal",
        "ret_wk": 15,
-       "rank": 3
+       "rank": 2
       },
       {
        "player": "Mason Tipton",
@@ -1390,7 +1355,7 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 6
       },
       {
@@ -1398,7 +1363,7 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -1414,7 +1379,7 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 8
       },
       {
@@ -1439,7 +1404,7 @@
        "team": "GB",
        "injury": "Concussion",
        "ret_wk": 15,
-       "rank": 4
+       "rank": 3
       },
       {
        "player": "Jared Wiley",
@@ -1447,7 +1412,7 @@
        "team": "KC",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 5
+       "rank": 4
       },
       {
        "player": "Michael Burton",
@@ -1463,7 +1428,7 @@
        "team": "IND",
        "injury": "Groin",
        "ret_wk": 15,
-       "rank": 6
+       "rank": 5
       },
       {
        "player": "Jordan Whittington",
@@ -1487,7 +1452,7 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 7
       },
       {
@@ -1502,6 +1467,7 @@
        "player": "Malik Willis",
        "pos": "QB",
        "team": "MIA",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "rank": 2
@@ -1511,7 +1477,7 @@
        "pos": "RB",
        "team": "ATL",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 12
       },
       {
@@ -1519,7 +1485,7 @@
        "pos": "RB",
        "team": "CHI",
        "injury": "Wrist",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 13
       },
       {
@@ -1543,6 +1509,7 @@
        "player": "Tyler Loop",
        "pos": "K",
        "team": "BAL",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "note": "back Dec 13 (W14)",
@@ -1639,7 +1606,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 5",
-       "rank": 7
+       "rank": 6
       },
       {
        "player": "Eli Stowers",
@@ -1647,7 +1614,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 8
+       "rank": 7
       },
       {
        "player": "Grant Calcaterra",
@@ -1655,7 +1622,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Dillon Gabriel",
@@ -1718,7 +1685,7 @@
        "pos": "RB",
        "team": "KC",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -1727,7 +1694,7 @@
        "team": "SF",
        "status": "IR-PUP",
        "injury": "Pectoral",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 4
       },
       {
@@ -1735,7 +1702,7 @@
        "pos": "WR",
        "team": "SF",
        "injury": "Knee - Meniscus",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -1763,23 +1730,13 @@
      "category": "Deeper Options",
      "players": [
       {
-       "player": "Caleb Lohner",
-       "pos": "TE",
-       "team": "DEN",
-       "status": "IR-R",
-       "injury": "Foot",
-       "ret_wk": 14,
-       "note": "return moved Dec 6\u2192Dec 13 (W14)",
-       "rank": 1
-      },
-      {
        "player": "Tip Reiman",
        "pos": "TE",
        "team": "ARI",
        "status": "IR-PUP",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 2
+       "rank": 1
       },
       {
        "player": "Joe Royer",
@@ -1788,7 +1745,7 @@
        "status": "IR-NFI",
        "injury": "Personal",
        "ret_wk": 15,
-       "rank": 3
+       "rank": 2
       },
       {
        "player": "Mason Tipton",
@@ -1804,7 +1761,7 @@
        "pos": "RB",
        "team": "HOU",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 7
       },
       {
@@ -1812,7 +1769,7 @@
        "pos": "QB",
        "team": "LAC",
        "injury": "Groin",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 1
       },
       {
@@ -1828,7 +1785,7 @@
        "pos": "RB",
        "team": "LAC",
        "injury": "Shoulder",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 9
       },
       {
@@ -1853,7 +1810,7 @@
        "team": "GB",
        "injury": "Concussion",
        "ret_wk": 15,
-       "rank": 4
+       "rank": 3
       },
       {
        "player": "Jared Wiley",
@@ -1861,7 +1818,7 @@
        "team": "KC",
        "injury": "Ankle",
        "ret_wk": 15,
-       "rank": 5
+       "rank": 4
       },
       {
        "player": "Michael Burton",
@@ -1877,7 +1834,7 @@
        "team": "IND",
        "injury": "Groin",
        "ret_wk": 15,
-       "rank": 6
+       "rank": 5
       },
       {
        "player": "Jordan Whittington",
@@ -1901,7 +1858,7 @@
        "pos": "WR",
        "team": "BUF",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 6
       },
       {
@@ -1916,6 +1873,7 @@
        "player": "Malik Willis",
        "pos": "QB",
        "team": "MIA",
+       "status": "IR-R",
        "injury": "Groin",
        "ret_wk": 14,
        "rank": 2
@@ -1925,7 +1883,7 @@
        "pos": "RB",
        "team": "ATL",
        "injury": "Hamstring",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 13
       },
       {
@@ -1933,7 +1891,7 @@
        "pos": "RB",
        "team": "CHI",
        "injury": "Wrist",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 14
       },
       {
@@ -2061,7 +2019,7 @@
        "team": "LV",
        "ret_wk": "Active",
        "note": "off IR, activated by Nov 5",
-       "rank": 7
+       "rank": 6
       },
       {
        "player": "Dylan Sampson",
@@ -2077,7 +2035,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 8
+       "rank": 7
       },
       {
        "player": "Grant Calcaterra",
@@ -2085,7 +2043,7 @@
        "team": "PHI",
        "ret_wk": "Active",
        "note": "off IR, activated by Oct 27",
-       "rank": 9
+       "rank": 8
       },
       {
        "player": "Dillon Gabriel",
