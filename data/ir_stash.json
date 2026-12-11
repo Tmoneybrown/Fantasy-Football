@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "graphic_date": "2026-12-10",
+ "updated": "2026-12-11",
+ "graphic_date": "2026-12-11",
  "weeks": {
   "W14": "Dec 10-14",
   "W15": "Dec 17-21",
@@ -98,7 +98,7 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -528,7 +528,7 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -957,7 +957,7 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
@@ -1347,7 +1347,7 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 3
       },
       {
@@ -1753,7 +1753,7 @@
        "team": "NO",
        "status": "IR-PUP",
        "injury": "Leg",
-       "ret_wk": 14,
+       "ret_wk": 15,
        "rank": 2
       },
       {
