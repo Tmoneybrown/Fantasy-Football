@@ -36,29 +36,29 @@
       "league": "TRTOFF",
       "team": "Travis***",
       "platform": "MFL",
-      "status": "red",
-      "summary": "No byes left, but still only one DB on the roster (lineup needs two)",
+      "status": "green",
+      "summary": "No bye problems; no NFL byes left (W15-17)",
       "items": [
         {
           "week": 15,
-          "slot": "DB",
-          "issue": "No byes, but Xavier Watts is still your only DB (the lineup needs two)",
-          "suggestion": "Add a DB: Ji'Ayir Brown (SF, 88), Malaki Starks (BAL, 86), Jaquan Brisker (PIT, 83) or Jonas Sanker (NO, 81)",
-          "severity": "red"
+          "slot": null,
+          "issue": "No teams on bye in W15",
+          "suggestion": "No move needed",
+          "severity": "green"
         },
         {
           "week": 16,
-          "slot": "DB",
-          "issue": "No byes, but still only one DB",
-          "suggestion": "Same DB fix",
-          "severity": "red"
+          "slot": null,
+          "issue": "No teams on bye in W16",
+          "suggestion": "No move needed",
+          "severity": "green"
         },
         {
           "week": 17,
-          "slot": "DB",
-          "issue": "No byes, but still only one DB",
-          "suggestion": "Same DB fix",
-          "severity": "red"
+          "slot": null,
+          "issue": "No teams on bye in W17",
+          "suggestion": "No move needed",
+          "severity": "green"
         }
       ]
     },
