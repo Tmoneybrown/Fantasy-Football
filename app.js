@@ -99,9 +99,7 @@
     add(league.platform);
     var aliases = {
       "TRTOFF": ["mfl"],
-      "Lonestar Dynasty": ["lonestar"],
-      "Brews and Q's": ["brews"],
-      "Tomball Never Dies": ["tomball"]
+      "Lonestar Dynasty": ["lonestar"]
     };
     (aliases[league.league] || []).forEach(add);
     var first = String(league.league || "").split(/\s+/)[0];
@@ -437,8 +435,6 @@
 
   function canonLeague(name) {
     if (name === "Lonestar Dynasty") return "Lonestar";
-    if (name === "Brews and Q's") return "Brews";
-    if (name === "Tomball Never Dies") return "Tomball";
     return name;
   }
 
@@ -502,7 +498,7 @@
       "</section>";
   }
 
-  var TEAM_ORDER = ["PCD", "TRTOFF", "Lonestar", "Brews", "Tomball"];
+  var TEAM_ORDER = ["PCD", "TRTOFF", "Lonestar"];
 
   function renderTeams(reports) {
     var maps = {};
