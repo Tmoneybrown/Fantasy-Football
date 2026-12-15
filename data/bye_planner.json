@@ -1,21 +1,14 @@
 {
-  "updated": "2026-12-08",
-  "weeks": "14-16",
+  "updated": "2026-12-15",
+  "weeks": "15-17",
   "leagues": [
     {
       "league": "PCD",
       "team": "Travis Brown*",
       "platform": "Sleeper",
       "status": "green",
-      "summary": "No bye problems; no starters on bye",
+      "summary": "No bye problems; no NFL byes left (W15-17)",
       "items": [
-        {
-          "week": 14,
-          "slot": null,
-          "issue": "No starters on bye (ARI, DAL off)",
-          "suggestion": "No move needed. Kyren Williams and Jameson Williams are questionable, so watch them; Kamara is the healthy bench RB",
-          "severity": "green"
-        },
         {
           "week": 15,
           "slot": null,
@@ -29,6 +22,13 @@
           "issue": "No teams on bye in W16",
           "suggestion": "No move needed",
           "severity": "green"
+        },
+        {
+          "week": 17,
+          "slot": null,
+          "issue": "No teams on bye in W17",
+          "suggestion": "No move needed",
+          "severity": "green"
         }
       ]
     },
@@ -37,24 +37,24 @@
       "team": "Travis***",
       "platform": "MFL",
       "status": "red",
-      "summary": "Only one DB on the roster all three weeks; Lamb off W14",
+      "summary": "No byes left, but still only one DB on the roster (lineup needs two)",
       "items": [
-        {
-          "week": 14,
-          "slot": "DB",
-          "issue": "CeeDee Lamb (DAL) is on bye, and Xavier Watts is still your only DB (the lineup needs two)",
-          "suggestion": "Olave, Jameson Williams and Deebo cover WR. Add a DB now: Chris Johnson (MIA, 79), Ji'Ayir Brown (SF, 78), Chuck Clark (DET, 78) or Jaquan Brisker (PIT, 77), all past their byes",
-          "severity": "red"
-        },
         {
           "week": 15,
           "slot": "DB",
-          "issue": "No byes, but still only one DB",
-          "suggestion": "Same DB fix: Chris Johnson, Ji'Ayir Brown, Chuck Clark or Brisker",
+          "issue": "No byes, but Xavier Watts is still your only DB (the lineup needs two)",
+          "suggestion": "Add a DB: Ji'Ayir Brown (SF, 88), Malaki Starks (BAL, 86), Jaquan Brisker (PIT, 83) or Jonas Sanker (NO, 81)",
           "severity": "red"
         },
         {
           "week": 16,
+          "slot": "DB",
+          "issue": "No byes, but still only one DB",
+          "suggestion": "Same DB fix",
+          "severity": "red"
+        },
+        {
+          "week": 17,
           "slot": "DB",
           "issue": "No byes, but still only one DB",
           "suggestion": "Same DB fix",
@@ -66,16 +66,9 @@
       "league": "Lonestar",
       "team": "Purdy Good***",
       "platform": "ESPN",
-      "status": "red",
-      "summary": "W14 TE hole, three players off",
+      "status": "green",
+      "summary": "No bye problems; no NFL byes left (W15-17)",
       "items": [
-        {
-          "week": 14,
-          "slot": "TE",
-          "issue": "Trey McBride (ARI), your only TE, plus CeeDee Lamb and Ryan Flournoy (both DAL) are on bye",
-          "suggestion": "Diggs and Malachi Fields at WR, Woody Marks at FLEX. Plan a short-term TE pickup: Hunter Henry (NE, 83.9) or Eli Raridon (NE, 65.1). Optional WR: Elic Ayomanor (TEN, 67.4)",
-          "severity": "red"
-        },
         {
           "week": 15,
           "slot": null,
@@ -87,6 +80,13 @@
           "week": 16,
           "slot": null,
           "issue": "No teams on bye in W16",
+          "suggestion": "No move needed",
+          "severity": "green"
+        },
+        {
+          "week": 17,
+          "slot": null,
+          "issue": "No teams on bye in W17",
           "suggestion": "No move needed",
           "severity": "green"
         }
@@ -96,16 +96,9 @@
       "league": "Brews",
       "team": "The Gofffather",
       "platform": "ESPN",
-      "status": "orange",
-      "summary": "W14 Lamb off, covered",
+      "status": "green",
+      "summary": "No bye problems; no NFL byes left (W15-17)",
       "items": [
-        {
-          "week": 14,
-          "slot": null,
-          "issue": "CeeDee Lamb (DAL) is on bye and Deebo Samuel is Out",
-          "suggestion": "Covered: Metcalf and McConkey at WR, Monangai at FLEX. Optional WR depth: Devaughn Vele (NO, 81.2). No move required",
-          "severity": "orange"
-        },
         {
           "week": 15,
           "slot": null,
@@ -117,6 +110,13 @@
           "week": 16,
           "slot": null,
           "issue": "No teams on bye in W16",
+          "suggestion": "No move needed",
+          "severity": "green"
+        },
+        {
+          "week": 17,
+          "slot": null,
+          "issue": "No teams on bye in W17",
           "suggestion": "No move needed",
           "severity": "green"
         }
@@ -127,15 +127,8 @@
       "team": "Baby Back Gibbs*",
       "platform": "ESPN",
       "status": "green",
-      "summary": "No bye problems; no players on bye",
+      "summary": "No bye problems; no NFL byes left (W15-17)",
       "items": [
-        {
-          "week": 14,
-          "slot": null,
-          "issue": "No players on bye (ARI, DAL off)",
-          "suggestion": "No move needed. Gibbs and Tank Dell are questionable; Montgomery and Croskey-Merritt are healthy bench backups",
-          "severity": "green"
-        },
         {
           "week": 15,
           "slot": null,
@@ -147,6 +140,13 @@
           "week": 16,
           "slot": null,
           "issue": "No teams on bye in W16",
+          "suggestion": "No move needed",
+          "severity": "green"
+        },
+        {
+          "week": 17,
+          "slot": null,
+          "issue": "No teams on bye in W17",
           "suggestion": "No move needed",
           "severity": "green"
         }
