@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "through_week": 14,
  "leagues": [
   {
@@ -54,6 +54,15 @@
     ],
     "TE": [
      {
+      "player": "Pat Freiermuth",
+      "team": "PIT",
+      "rank": 9,
+      "pts": 102.1,
+      "status": "drop",
+      "note": "dropped Wed 12/16",
+      "tag": "DROP"
+     },
+     {
       "player": "Michael Mayer",
       "team": "LV",
       "rank": 15,
@@ -87,17 +96,19 @@
       "rank": 25,
       "pts": 65.9,
       "status": "fa"
-     },
-     {
-      "player": "Tyler Higbee",
-      "team": "LAR",
-      "rank": 26,
-      "pts": 65.3,
-      "status": "fa"
      }
     ]
    },
-   "new_drops": []
+   "new_drops": [
+    {
+     "player": "Pat Freiermuth",
+     "pos": "TE",
+     "team": "PIT",
+     "rank": 9,
+     "pts": 102.1,
+     "note": "dropped Wed 12/16"
+    }
+   ]
   },
   {
    "league": "TRTOFF",
@@ -387,13 +398,6 @@
       "team": "CAR",
       "rank": 16,
       "pts": 85.7,
-      "status": "fa"
-     },
-     {
-      "player": "Cade Otton",
-      "team": "TB",
-      "rank": 24,
-      "pts": 67.2,
       "status": "fa"
      },
      {
