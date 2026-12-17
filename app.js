@@ -98,7 +98,6 @@
     add(league.league);
     add(league.platform);
     var aliases = {
-      "TRTOFF": ["mfl"],
       "Lonestar Dynasty": ["lonestar"]
     };
     (aliases[league.league] || []).forEach(add);
@@ -498,7 +497,7 @@
       "</section>";
   }
 
-  var TEAM_ORDER = ["PCD", "TRTOFF", "Lonestar"];
+  var TEAM_ORDER = ["PCD", "Lonestar"];
 
   function renderTeams(reports) {
     var maps = {};

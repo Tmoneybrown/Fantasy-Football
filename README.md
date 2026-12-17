@@ -1,6 +1,6 @@
 # Fantasy Football Routines
 
-Weekly checks for three leagues: PCD, TRTOFF, and Lonestar Dynasty. All times Central.
+Weekly checks for two leagues: PCD and Lonestar Dynasty. All times Central.
 
 Live site: https://tmoneybrown.github.io/fantasy-football/
 
