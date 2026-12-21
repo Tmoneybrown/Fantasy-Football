@@ -1,212 +1,123 @@
 {
- "updated": "2026-12-18",
- "through_week": 14,
- "leagues": [
-  {
-   "league": "PCD",
-   "team": "Travis Brown*",
-   "platform": "Sleeper",
-   "scoring": "Half PPR",
-   "top_by_pos": {
-    "QB": [
-     {
-      "player": "Matthew Stafford",
-      "team": "LAR",
-      "rank": 14,
-      "pts": 194.5,
-      "status": "drop",
-      "note": "dropped Thu 12/17",
-      "tag": "DROP"
-     },
-     {
-      "player": "Tyler Shough",
-      "team": "NO",
-      "rank": 16,
-      "pts": 192.1,
-      "status": "fa"
-     },
-     {
-      "player": "Geno Smith",
-      "team": "NYJ",
-      "rank": 18,
-      "pts": 185.8,
-      "status": "fa"
-     },
-     {
-      "player": "Jacoby Brissett",
-      "team": "BAL",
-      "rank": 19,
-      "pts": 182.2,
-      "status": "fa"
-     },
-     {
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "rank": 21,
-      "pts": 170.9,
-      "status": "fa"
-     },
-     {
-      "player": "Deshaun Watson",
-      "team": "CLE",
-      "rank": 22,
-      "pts": 160.7,
-      "status": "fa"
-     }
-    ],
-    "TE": [
-     {
-      "player": "Pat Freiermuth",
-      "team": "PIT",
-      "rank": 9,
-      "pts": 102.1,
-      "status": "drop",
-      "note": "dropped Wed 12/16"
-     },
-     {
-      "player": "Michael Mayer",
-      "team": "LV",
-      "rank": 15,
-      "pts": 86.0,
-      "status": "fa"
-     },
-     {
-      "player": "Juwan Johnson",
-      "team": "NO",
-      "rank": 18,
-      "pts": 79.5,
-      "status": "fa"
-     },
-     {
-      "player": "Cade Otton",
-      "team": "TB",
-      "rank": 24,
-      "pts": 67.2,
-      "status": "fa"
-     },
-     {
-      "player": "Greg Dulcich",
-      "team": "MIA",
-      "rank": 25,
-      "pts": 65.9,
-      "status": "fa"
-     },
-     {
-      "player": "Tyler Higbee",
-      "team": "LAR",
-      "rank": 26,
-      "pts": 65.3,
-      "status": "fa"
-     }
-    ]
-   },
-   "new_drops": [
+  "updated": "2026-12-21",
+  "through_week": 14,
+  "leagues": [
     {
-     "player": "Pat Freiermuth",
-     "pos": "TE",
-     "team": "PIT",
-     "rank": 9,
-     "pts": 102.1,
-     "note": "dropped Wed 12/16"
-    },
-    {
-     "player": "Matthew Stafford",
-     "pos": "QB",
-     "team": "LAR",
-     "rank": 14,
-     "pts": 194.5,
-     "note": "dropped Thu 12/17"
+      "league": "PCD",
+      "team": "Travis Brown*",
+      "platform": "Sleeper",
+      "scoring": "Half PPR",
+      "top_by_pos": {
+        "QB": [
+          {
+            "player": "Matthew Stafford",
+            "team": "LAR",
+            "rank": 14,
+            "pts": 194.5,
+            "status": "drop",
+            "note": "dropped Thu 12/17",
+            "tag": "DROP"
+          },
+          {
+            "player": "Tyler Shough",
+            "team": "NO",
+            "rank": 16,
+            "pts": 192.1,
+            "status": "fa"
+          },
+          {
+            "player": "Geno Smith",
+            "team": "NYJ",
+            "rank": 18,
+            "pts": 185.8,
+            "status": "fa"
+          },
+          {
+            "player": "Jacoby Brissett",
+            "team": "BAL",
+            "rank": 19,
+            "pts": 182.2,
+            "status": "fa"
+          },
+          {
+            "player": "Justin Herbert",
+            "team": "LAC",
+            "rank": 21,
+            "pts": 170.9,
+            "status": "fa"
+          },
+          {
+            "player": "Deshaun Watson",
+            "team": "CLE",
+            "rank": 22,
+            "pts": 160.7,
+            "status": "fa"
+          }
+        ],
+        "TE": [
+          {
+            "player": "Pat Freiermuth",
+            "team": "PIT",
+            "rank": 9,
+            "pts": 102.1,
+            "status": "drop",
+            "note": "dropped Wed 12/16"
+          },
+          {
+            "player": "Michael Mayer",
+            "team": "LV",
+            "rank": 15,
+            "pts": 86.0,
+            "status": "fa"
+          },
+          {
+            "player": "Juwan Johnson",
+            "team": "NO",
+            "rank": 18,
+            "pts": 79.5,
+            "status": "fa"
+          },
+          {
+            "player": "Cade Otton",
+            "team": "TB",
+            "rank": 24,
+            "pts": 67.2,
+            "status": "fa"
+          },
+          {
+            "player": "Greg Dulcich",
+            "team": "MIA",
+            "rank": 25,
+            "pts": 65.9,
+            "status": "fa"
+          },
+          {
+            "player": "Tyler Higbee",
+            "team": "LAR",
+            "rank": 26,
+            "pts": 65.3,
+            "status": "fa"
+          }
+        ]
+      },
+      "new_drops": [
+        {
+          "player": "Pat Freiermuth",
+          "pos": "TE",
+          "team": "PIT",
+          "rank": 9,
+          "pts": 102.1,
+          "note": "dropped Wed 12/16"
+        },
+        {
+          "player": "Matthew Stafford",
+          "pos": "QB",
+          "team": "LAR",
+          "rank": 14,
+          "pts": 194.5,
+          "note": "dropped Thu 12/17"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "league": "Lonestar Dynasty",
-   "team": "Purdy Good***",
-   "platform": "ESPN",
-   "scoring": "Half PPR",
-   "top_by_pos": {
-    "QB": [
-     {
-      "player": "Jacoby Brissett",
-      "team": "BAL",
-      "rank": 19,
-      "pts": 200.6,
-      "status": "fa"
-     },
-     {
-      "player": "Malik Willis",
-      "team": "MIA",
-      "rank": 27,
-      "pts": 117.2,
-      "status": "fa",
-      "injury": "IR"
-     },
-     {
-      "player": "Jameis Winston",
-      "team": "NYG",
-      "rank": 29,
-      "pts": 104.3,
-      "status": "fa"
-     },
-     {
-      "player": "Daniel Jones",
-      "team": "ATL",
-      "rank": 30,
-      "pts": 100.8,
-      "status": "fa"
-     }
-    ],
-    "TE": [
-     {
-      "player": "Hunter Henry",
-      "team": "NE",
-      "rank": 12,
-      "pts": 89.7,
-      "status": "drop",
-      "note": "dropped since 12/17",
-      "tag": "DROP"
-     },
-     {
-      "player": "Greg Dulcich",
-      "team": "MIA",
-      "rank": 25,
-      "pts": 65.9,
-      "status": "fa",
-      "injury": "Questionable"
-     },
-     {
-      "player": "Tyler Higbee",
-      "team": "LAR",
-      "rank": 26,
-      "pts": 65.3,
-      "status": "fa"
-     },
-     {
-      "player": "Darnell Washington",
-      "team": "PIT",
-      "rank": 28,
-      "pts": 64.6,
-      "status": "fa"
-     },
-     {
-      "player": "Mark Andrews",
-      "team": "BAL",
-      "rank": 30,
-      "pts": 61.7,
-      "status": "fa"
-     }
-    ]
-   },
-   "new_drops": [
-    {
-     "player": "Hunter Henry",
-     "pos": "TE",
-     "team": "NE",
-     "rank": 12,
-     "pts": 89.7,
-     "note": "dropped since 12/17"
-    }
-   ]
-  }
- ]
+  ]
 }

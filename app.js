@@ -97,9 +97,7 @@
     }
     add(league.league);
     add(league.platform);
-    var aliases = {
-      "Lonestar Dynasty": ["lonestar"]
-    };
+    var aliases = {};
     (aliases[league.league] || []).forEach(add);
     var first = String(league.league || "").split(/\s+/)[0];
     if (first.length >= 3) add(first);
@@ -433,7 +431,6 @@
   ];
 
   function canonLeague(name) {
-    if (name === "Lonestar Dynasty") return "Lonestar";
     return name;
   }
 
@@ -497,7 +494,7 @@
       "</section>";
   }
 
-  var TEAM_ORDER = ["PCD", "Lonestar"];
+  var TEAM_ORDER = ["PCD"];
 
   function renderTeams(reports) {
     var maps = {};

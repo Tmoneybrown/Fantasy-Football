@@ -1,41 +1,11 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "weeks": "15-17",
   "leagues": [
     {
       "league": "PCD",
       "team": "Travis Brown*",
       "platform": "Sleeper",
-      "status": "green",
-      "summary": "No bye problems; no NFL byes left (W15-17)",
-      "items": [
-        {
-          "week": 15,
-          "slot": null,
-          "issue": "No teams on bye in W15",
-          "suggestion": "No move needed",
-          "severity": "green"
-        },
-        {
-          "week": 16,
-          "slot": null,
-          "issue": "No teams on bye in W16",
-          "suggestion": "No move needed",
-          "severity": "green"
-        },
-        {
-          "week": 17,
-          "slot": null,
-          "issue": "No teams on bye in W17",
-          "suggestion": "No move needed",
-          "severity": "green"
-        }
-      ]
-    },
-        {
-      "league": "Lonestar",
-      "team": "Purdy Good***",
-      "platform": "ESPN",
       "status": "green",
       "summary": "No bye problems; no NFL byes left (W15-17)",
       "items": [
