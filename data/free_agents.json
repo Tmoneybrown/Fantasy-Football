@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "through_week": 15,
  "leagues": [
   {
@@ -9,6 +9,15 @@
    "scoring": "Half PPR",
    "top_by_pos": {
     "QB": [
+     {
+      "player": "Kirk Cousins",
+      "team": "MIN",
+      "rank": 8,
+      "pts": 265.3,
+      "status": "drop",
+      "note": "dropped Wed 12/23",
+      "tag": "DROP"
+     },
      {
       "player": "Matthew Stafford",
       "team": "LAR",
@@ -44,13 +53,6 @@
       "rank": 21,
       "pts": 188.5,
       "status": "fa"
-     },
-     {
-      "player": "Sam Darnold",
-      "team": "SEA",
-      "rank": 22,
-      "pts": 170.7,
-      "status": "fa"
      }
     ],
     "TE": [
@@ -61,6 +63,15 @@
       "pts": 109.0,
       "status": "drop",
       "note": "dropped Wed 12/16"
+     },
+     {
+      "player": "Kyle Pitts Sr.",
+      "team": "ATL",
+      "rank": 13,
+      "pts": 92.3,
+      "status": "drop",
+      "note": "dropped Wed 12/23",
+      "tag": "DROP"
      },
      {
       "player": "Michael Mayer",
@@ -89,17 +100,18 @@
       "rank": 25,
       "pts": 71.4,
       "status": "fa"
-     },
-     {
-      "player": "Mason Taylor",
-      "team": "NYJ",
-      "rank": 26,
-      "pts": 71.3,
-      "status": "fa"
      }
     ]
    },
    "new_drops": [
+    {
+     "player": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "rank": 8,
+     "pts": 265.3,
+     "note": "dropped Wed 12/23"
+    },
     {
      "player": "Pat Freiermuth",
      "pos": "TE",
@@ -107,6 +119,14 @@
      "rank": 9,
      "pts": 109.0,
      "note": "dropped Wed 12/16"
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "team": "ATL",
+     "rank": 13,
+     "pts": 92.3,
+     "note": "dropped Wed 12/23"
     },
     {
      "player": "Matthew Stafford",
