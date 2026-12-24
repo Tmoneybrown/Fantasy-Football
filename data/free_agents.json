@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "through_week": 15,
  "leagues": [
   {
@@ -15,8 +15,7 @@
       "rank": 8,
       "pts": 265.3,
       "status": "drop",
-      "note": "dropped Wed 12/23",
-      "tag": "DROP"
+      "note": "dropped Wed 12/23"
      },
      {
       "player": "Matthew Stafford",
@@ -34,13 +33,6 @@
       "status": "fa"
      },
      {
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "rank": 18,
-      "pts": 193.3,
-      "status": "fa"
-     },
-     {
       "player": "Tyler Shough",
       "team": "NO",
       "rank": 20,
@@ -52,6 +44,13 @@
       "team": "BAL",
       "rank": 21,
       "pts": 188.5,
+      "status": "fa"
+     },
+     {
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "rank": 22,
+      "pts": 170.7,
       "status": "fa"
      }
     ],
@@ -70,8 +69,7 @@
       "rank": 13,
       "pts": 92.3,
       "status": "drop",
-      "note": "dropped Wed 12/23",
-      "tag": "DROP"
+      "note": "dropped Wed 12/23"
      },
      {
       "player": "Michael Mayer",
@@ -135,6 +133,14 @@
      "rank": 15,
      "pts": 209.5,
      "note": "dropped Thu 12/17"
+    },
+    {
+     "player": "Baker Mayfield",
+     "pos": "QB",
+     "team": "TB",
+     "rank": 25,
+     "pts": 145.4,
+     "note": "dropped Wed 12/23"
     }
    ]
   }
